@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-28T07:38:12.080173+00:00",
+ "generated_at": "2026-11-28T19:55:59.508287+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-11-28T07:34:59+00:00",
-  "cycles": 124,
+  "last_cycle": "2026-11-28T19:54:46+00:00",
+  "cycles": 125,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -59,11 +59,11 @@
    "2026-11-25": 2,
    "2026-11-26": 2,
    "2026-11-27": 2,
-   "2026-11-28": 1
+   "2026-11-28": 2
   },
-  "cycles_30d": 55,
+  "cycles_30d": 56,
   "max_gap_hours_30d": 27.2,
-  "distinct_snapshots": 39,
+  "distinct_snapshots": 40,
   "failures": [
    {
     "run_id": 45897915095,
@@ -501,12 +501,12 @@
   "datasets": 223,
   "resources": 1636,
   "organizations": 32,
-  "prov_events": 68,
-  "prov_records": 68,
+  "prov_events": 69,
+  "prov_records": 69,
   "critical": 14,
   "datasets_changed": 14,
   "by_type": {
-   "CONTENT_MOD": 54,
+   "CONTENT_MOD": 55,
    "SCHEMA_DRIFT": 14,
    "NEW": 3,
    "REMOVED": 3,
@@ -514,6 +514,20 @@
   }
  },
  "events": [
+  {
+   "when": "2026-11-28T19:54:46+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
+   "name": "servidores",
+   "title": "Servidores",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld"
+  },
   {
    "when": "2026-11-27T21:05:25+00:00",
    "type": "CONTENT_MOD",
@@ -1753,6 +1767,19 @@
  ],
  "datasets": [
   {
+   "id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
+   "name": "servidores",
+   "title": "Servidores",
+   "organization": "Secretaria de Administração e Gestão de Pessoas",
+   "resources": 15,
+   "metadata_modified": "2026-11-28T14:35:00.447358",
+   "prov_records": 2,
+   "prov_log": "4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld",
+   "changes": 2,
+   "last_change": "2026-11-28T19:54:46+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
    "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
@@ -1920,19 +1947,6 @@
    "changes": 1,
    "last_change": "2026-11-03T23:13:29+00:00",
    "last_type": "NOT_FINGERPRINTED"
-  },
-  {
-   "id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
-   "name": "servidores",
-   "title": "Servidores",
-   "organization": "Secretaria de Administração e Gestão de Pessoas",
-   "resources": 15,
-   "metadata_modified": "2026-10-29T19:48:14.592025",
-   "prov_records": 1,
-   "prov_log": "4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld",
-   "changes": 1,
-   "last_change": "2026-11-03T23:13:29+00:00",
-   "last_type": "SCHEMA_DRIFT"
   },
   {
    "id": "ebda936c-f15a-4e0d-b8b6-5a9e270b0b67",
