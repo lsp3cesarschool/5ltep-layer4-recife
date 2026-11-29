@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-28T19:55:59.508287+00:00",
+ "generated_at": "2026-11-29T07:09:42.272593+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -65,6 +65,14 @@
   "max_gap_hours_30d": 27.2,
   "distinct_snapshots": 40,
   "failures": [
+   {
+    "run_id": 46236671829,
+    "when": "2026-11-29T07:09:31+00:00",
+    "category": "portal_down",
+    "detail": "HTTP 503 Service Unavailable (/api/3/action/package_list)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 45897915095,
     "when": "2026-11-26T21:24:22+00:00",
@@ -493,7 +501,7 @@
   "failures_by_category": {
    "network": 40,
    "unknown": 12,
-   "portal_down": 1
+   "portal_down": 2
   },
   "unread_last_cycle": []
  },

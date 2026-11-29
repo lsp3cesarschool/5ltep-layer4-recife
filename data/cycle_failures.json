@@ -422,5 +422,13 @@
   "detail": "step: Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
   "step": "Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
   "source": "actions"
+ },
+ {
+  "run_id": 46236671829,
+  "when": "2026-11-29T07:09:31+00:00",
+  "category": "portal_down",
+  "detail": "HTTP 503 Service Unavailable (/api/3/action/package_list)",
+  "step": "Run monitoring cycle",
+  "source": "cycle"
  }
 ]
