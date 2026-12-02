@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T01:50:24.613718+00:00",
+ "generated_at": "2026-12-02T02:12:15.137271+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-01T01:48:44+00:00",
-  "cycles": 128,
+  "last_cycle": "2026-12-02T02:04:25+00:00",
+  "cycles": 129,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -62,11 +62,12 @@
    "2026-11-28": 2,
    "2026-11-29": 1,
    "2026-11-30": 1,
-   "2026-12-01": 1
+   "2026-12-01": 1,
+   "2026-12-02": 1
   },
-  "cycles_30d": 59,
+  "cycles_30d": 60,
   "max_gap_hours_30d": 27.2,
-  "distinct_snapshots": 41,
+  "distinct_snapshots": 42,
   "failures": [
    {
     "run_id": 46236671829,
@@ -506,25 +507,69 @@
    "unknown": 12,
    "portal_down": 2
   },
-  "unread_last_cycle": []
+  "unread_last_cycle": [
+   "telecentros"
+  ]
  },
  "totals": {
-  "datasets": 223,
-  "resources": 1636,
+  "datasets": 222,
+  "resources": 1634,
   "organizations": 32,
-  "prov_events": 70,
-  "prov_records": 70,
-  "critical": 14,
+  "prov_events": 72,
+  "prov_records": 72,
+  "critical": 15,
   "datasets_changed": 14,
   "by_type": {
-   "CONTENT_MOD": 56,
-   "SCHEMA_DRIFT": 14,
+   "REMOVED": 4,
+   "CONTENT_MOD": 57,
+   "SCHEMA_DRIFT": 15,
    "NEW": 3,
-   "REMOVED": 3,
    "NOT_FINGERPRINTED": 13
   }
  },
  "events": [
+  {
+   "when": "2026-12-02T02:04:25+00:00",
+   "type": "REMOVED",
+   "severity": "WARNING",
+   "dataset_id": "2fcef8e3-3a27-4587-bca1-734fee243b07",
+   "name": "telecentros",
+   "title": "Telecentros",
+   "summary": "Dataset no longer listed",
+   "summary_pt": "Conjunto deixou de ser listado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-02T02:04:25+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-02T02:04:25+00:00",
+   "type": "SCHEMA_DRIFT",
+   "severity": "CRITICAL",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "1 resource(s) removed; file size updated; file date updated",
+   "summary_pt": "1 recurso(s) removido(s); tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-01T01:48:44+00:00",
    "type": "CONTENT_MOD",
@@ -1797,12 +1842,25 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "resources": 9,
-   "metadata_modified": "2026-11-30T10:02:54.819557",
-   "prov_records": 23,
+   "metadata_modified": "2026-12-01T10:03:23.907973",
+   "prov_records": 24,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 23,
-   "last_change": "2026-12-01T01:48:44+00:00",
+   "changes": 24,
+   "last_change": "2026-12-02T02:04:25+00:00",
    "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 36,
+   "metadata_modified": "2026-12-01T14:07:10.203719",
+   "prov_records": 15,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 15,
+   "last_change": "2026-12-02T02:04:25+00:00",
+   "last_type": "SCHEMA_DRIFT"
   },
   {
    "id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
@@ -1815,19 +1873,6 @@
    "prov_log": "4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld",
    "changes": 2,
    "last_change": "2026-11-28T19:54:46+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 37,
-   "metadata_modified": "2026-11-27T19:25:58.909763",
-   "prov_records": 14,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 14,
-   "last_change": "2026-11-27T21:05:25+00:00",
    "last_type": "CONTENT_MOD"
   },
   {
@@ -2539,19 +2584,6 @@
    "organization": "Secretaria de Educação",
    "resources": 1,
    "metadata_modified": "2026-03-06T18:37:03.652899",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
-   "id": "2fcef8e3-3a27-4587-bca1-734fee243b07",
-   "name": "telecentros",
-   "title": "Telecentros",
-   "organization": "Secretaria de Cidadania e Cultura de Paz",
-   "resources": 1,
-   "metadata_modified": "2026-03-06T18:36:55.396400",
    "prov_records": 0,
    "prov_log": null,
    "changes": 0,
@@ -4692,8 +4724,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1635,
-  "dados.recife.pe.gov.br": 1
+  "dados.recife.pe.gov.br:443": 1634
  },
  "urls_without_host": [],
  "relocations": [
