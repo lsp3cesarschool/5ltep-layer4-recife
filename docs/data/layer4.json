@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T02:12:15.137271+00:00",
+ "generated_at": "2026-12-03T07:00:54.579685+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-02T02:04:25+00:00",
-  "cycles": 129,
+  "last_cycle": "2026-12-03T06:58:56+00:00",
+  "cycles": 130,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -63,12 +63,21 @@
    "2026-11-29": 1,
    "2026-11-30": 1,
    "2026-12-01": 1,
-   "2026-12-02": 1
+   "2026-12-02": 1,
+   "2026-12-03": 1
   },
-  "cycles_30d": 60,
-  "max_gap_hours_30d": 27.2,
-  "distinct_snapshots": 42,
+  "cycles_30d": 61,
+  "max_gap_hours_30d": 28.9,
+  "distinct_snapshots": 43,
   "failures": [
+   {
+    "run_id": 46792188625,
+    "when": "2026-12-02T02:04:02+00:00",
+    "category": "unknown",
+    "detail": "step: Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
+    "step": "Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
+    "source": "actions"
+   },
    {
     "run_id": 46236671829,
     "when": "2026-11-29T07:09:31+00:00",
@@ -504,30 +513,126 @@
   ],
   "failures_by_category": {
    "network": 40,
-   "unknown": 12,
+   "unknown": 13,
    "portal_down": 2
   },
-  "unread_last_cycle": [
-   "telecentros"
-  ]
+  "unread_last_cycle": []
  },
  "totals": {
-  "datasets": 222,
-  "resources": 1634,
+  "datasets": 223,
+  "resources": 1635,
   "organizations": 32,
-  "prov_events": 72,
-  "prov_records": 72,
+  "prov_events": 78,
+  "prov_records": 78,
   "critical": 15,
   "datasets_changed": 14,
   "by_type": {
+   "NEW": 4,
+   "CONTENT_MOD": 63,
    "REMOVED": 4,
-   "CONTENT_MOD": 57,
    "SCHEMA_DRIFT": 15,
-   "NEW": 3,
    "NOT_FINGERPRINTED": 13
   }
  },
  "events": [
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "NEW",
+   "severity": "INFO",
+   "dataset_id": "2fcef8e3-3a27-4587-bca1-734fee243b07",
+   "name": "telecentros",
+   "title": "Telecentros",
+   "summary": "Dataset published (1 resources)",
+   "summary_pt": "Conjunto publicado (1 recursos)",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "dca76666-842e-48cb-b005-6670d7212b46",
+   "name": "servico-de-atendimento-movel-de-urgencia-samu-2026",
+   "title": "Serviço de Atendimento Móvel de Urgência - SAMU 2026",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "dca76666-842e-48cb-b005-6670d7212b46.jsonld"
+  },
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "ae32808e-ab98-4fe4-bacf-a72b2ac14551",
+   "name": "imposto-sobre-transmissao-de-bens-imoveis-itbi",
+   "title": "Imposto sobre Transmissão de Bens Imóveis (ITBI)",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "ae32808e-ab98-4fe4-bacf-a72b2ac14551.jsonld"
+  },
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "4a82b8b9-66a1-441c-aece-dfdf1dbbf994",
+   "name": "imposto-predial-e-territorial-urbano-iptu",
+   "title": "Imposto Predial e Territorial Urbano (IPTU)",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "4a82b8b9-66a1-441c-aece-dfdf1dbbf994.jsonld"
+  },
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "3442510c-c85a-4271-bd2d-49cdff392459",
+   "name": "empresas-da-cidade-do-recife",
+   "title": "Empresas da Cidade do Recife",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "3442510c-c85a-4271-bd2d-49cdff392459.jsonld"
+  },
+  {
+   "when": "2026-12-03T06:58:56+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-02T02:04:25+00:00",
    "type": "REMOVED",
@@ -1837,16 +1942,68 @@
  ],
  "datasets": [
   {
+   "id": "dca76666-842e-48cb-b005-6670d7212b46",
+   "name": "servico-de-atendimento-movel-de-urgencia-samu-2026",
+   "title": "Serviço de Atendimento Móvel de Urgência - SAMU 2026",
+   "organization": "Secretaria de Saúde",
+   "resources": 2,
+   "metadata_modified": "2026-12-02T15:30:50.403801",
+   "prov_records": 2,
+   "prov_log": "dca76666-842e-48cb-b005-6670d7212b46.jsonld",
+   "changes": 3,
+   "last_change": "2026-12-03T06:58:56+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "ae32808e-ab98-4fe4-bacf-a72b2ac14551",
+   "name": "imposto-sobre-transmissao-de-bens-imoveis-itbi",
+   "title": "Imposto sobre Transmissão de Bens Imóveis (ITBI)",
+   "organization": "Secretaria de Finanças",
+   "resources": 13,
+   "metadata_modified": "2026-12-03T02:06:21.140519",
+   "prov_records": 3,
+   "prov_log": "ae32808e-ab98-4fe4-bacf-a72b2ac14551.jsonld",
+   "changes": 3,
+   "last_change": "2026-12-03T06:58:56+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "4a82b8b9-66a1-441c-aece-dfdf1dbbf994",
+   "name": "imposto-predial-e-territorial-urbano-iptu",
+   "title": "Imposto Predial e Territorial Urbano (IPTU)",
+   "organization": "Secretaria de Finanças",
+   "resources": 23,
+   "metadata_modified": "2026-12-03T02:05:55.505580",
+   "prov_records": 3,
+   "prov_log": "4a82b8b9-66a1-441c-aece-dfdf1dbbf994.jsonld",
+   "changes": 3,
+   "last_change": "2026-12-03T06:58:56+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
    "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "resources": 9,
-   "metadata_modified": "2026-12-01T10:03:23.907973",
-   "prov_records": 24,
+   "metadata_modified": "2026-12-02T10:02:58.417869",
+   "prov_records": 25,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 24,
-   "last_change": "2026-12-02T02:04:25+00:00",
+   "changes": 25,
+   "last_change": "2026-12-03T06:58:56+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "3442510c-c85a-4271-bd2d-49cdff392459",
+   "name": "empresas-da-cidade-do-recife",
+   "title": "Empresas da Cidade do Recife",
+   "organization": "Secretaria de Finanças",
+   "resources": 3,
+   "metadata_modified": "2026-12-03T02:06:28.084369",
+   "prov_records": 3,
+   "prov_log": "3442510c-c85a-4271-bd2d-49cdff392459.jsonld",
+   "changes": 3,
+   "last_change": "2026-12-03T06:58:56+00:00",
    "last_type": "CONTENT_MOD"
   },
   {
@@ -1855,12 +2012,25 @@
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
    "resources": 36,
-   "metadata_modified": "2026-12-01T14:07:10.203719",
-   "prov_records": 15,
+   "metadata_modified": "2026-12-02T11:00:58.326127",
+   "prov_records": 16,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 15,
+   "changes": 16,
+   "last_change": "2026-12-03T06:58:56+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "2fcef8e3-3a27-4587-bca1-734fee243b07",
+   "name": "telecentros",
+   "title": "Telecentros",
+   "organization": "Secretaria de Cidadania e Cultura de Paz",
+   "resources": 1,
+   "metadata_modified": "2026-03-06T18:36:55.396400",
+   "prov_records": 0,
+   "prov_log": null,
+   "changes": 1,
    "last_change": "2026-12-02T02:04:25+00:00",
-   "last_type": "SCHEMA_DRIFT"
+   "last_type": "REMOVED"
   },
   {
    "id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
@@ -1965,19 +2135,6 @@
    "changes": 1,
    "last_change": "2026-11-12T23:30:37+00:00",
    "last_type": "SCHEMA_DRIFT"
-  },
-  {
-   "id": "dca76666-842e-48cb-b005-6670d7212b46",
-   "name": "servico-de-atendimento-movel-de-urgencia-samu-2026",
-   "title": "Serviço de Atendimento Móvel de Urgência - SAMU 2026",
-   "organization": "Secretaria de Saúde",
-   "resources": 2,
-   "metadata_modified": "2026-11-06T18:39:32.125665",
-   "prov_records": 1,
-   "prov_log": "dca76666-842e-48cb-b005-6670d7212b46.jsonld",
-   "changes": 2,
-   "last_change": "2026-11-06T19:17:19+00:00",
-   "last_type": "CONTENT_MOD"
   },
   {
    "id": "077c537f-49ef-47e6-b2bf-410f971dcd68",
@@ -2147,45 +2304,6 @@
    "changes": 1,
    "last_change": "2026-11-03T23:13:29+00:00",
    "last_type": "NOT_FINGERPRINTED"
-  },
-  {
-   "id": "ae32808e-ab98-4fe4-bacf-a72b2ac14551",
-   "name": "imposto-sobre-transmissao-de-bens-imoveis-itbi",
-   "title": "Imposto sobre Transmissão de Bens Imóveis (ITBI)",
-   "organization": "Secretaria de Finanças",
-   "resources": 13,
-   "metadata_modified": "2026-11-03T02:05:00.759391",
-   "prov_records": 2,
-   "prov_log": "ae32808e-ab98-4fe4-bacf-a72b2ac14551.jsonld",
-   "changes": 2,
-   "last_change": "2026-11-03T23:13:29+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "4a82b8b9-66a1-441c-aece-dfdf1dbbf994",
-   "name": "imposto-predial-e-territorial-urbano-iptu",
-   "title": "Imposto Predial e Territorial Urbano (IPTU)",
-   "organization": "Secretaria de Finanças",
-   "resources": 23,
-   "metadata_modified": "2026-11-03T02:04:58.114766",
-   "prov_records": 2,
-   "prov_log": "4a82b8b9-66a1-441c-aece-dfdf1dbbf994.jsonld",
-   "changes": 2,
-   "last_change": "2026-11-03T23:13:29+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "3442510c-c85a-4271-bd2d-49cdff392459",
-   "name": "empresas-da-cidade-do-recife",
-   "title": "Empresas da Cidade do Recife",
-   "organization": "Secretaria de Finanças",
-   "resources": 3,
-   "metadata_modified": "2026-11-03T02:05:05.664328",
-   "prov_records": 2,
-   "prov_log": "3442510c-c85a-4271-bd2d-49cdff392459.jsonld",
-   "changes": 2,
-   "last_change": "2026-11-03T23:13:29+00:00",
-   "last_type": "CONTENT_MOD"
   },
   {
    "id": "cb5cba0a-1e92-496a-964c-152d4b7377e2",
@@ -4724,7 +4842,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1634
+  "dados.recife.pe.gov.br:443": 1635
  },
  "urls_without_host": [],
  "relocations": [
