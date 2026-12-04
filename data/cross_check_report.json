@@ -1,11 +1,11 @@
 {
   "status": "STALE",
-  "checked_at": "2026-12-01T21:44:40.369612+00:00",
-  "duration_seconds": 123.79,
+  "checked_at": "2026-12-04T04:40:47.999341+00:00",
+  "duration_seconds": 132.46,
   "portal_url": "https://dados.recife.pe.gov.br",
-  "snapshot_run_id": "20261201T014844Z",
-  "snapshot_file": "snapshot_20261201T014844Z.json",
-  "snapshot_age_hours": 19.93,
+  "snapshot_run_id": "20261203T065856Z",
+  "snapshot_file": "snapshot_20261203T065856Z.json",
+  "snapshot_age_hours": 21.7,
   "monitor_tolerance_hours": 7,
   "coverage_ratio": 1.0,
   "min_coverage_ratio": 0.9,
@@ -20,16 +20,16 @@
     {
       "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
       "name": "diario-oficial",
-      "snapshot_metadata_modified": "2026-11-27T19:25:58.909763",
-      "live_metadata_modified": "2026-12-01T14:07:10.203719",
-      "snapshot_num_resources": 37,
-      "live_num_resources": 36
+      "snapshot_metadata_modified": "2026-12-02T11:00:58.326127",
+      "live_metadata_modified": "2026-12-04T00:43:19.119634",
+      "snapshot_num_resources": 36,
+      "live_num_resources": 53
     },
     {
       "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
       "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-      "snapshot_metadata_modified": "2026-11-30T10:02:54.819557",
-      "live_metadata_modified": "2026-12-01T10:03:23.907973",
+      "snapshot_metadata_modified": "2026-12-02T10:02:58.417869",
+      "live_metadata_modified": "2026-12-03T10:04:08.357526",
       "snapshot_num_resources": 9,
       "live_num_resources": 9
     }
