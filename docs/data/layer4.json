@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T07:00:54.579685+00:00",
+ "generated_at": "2026-12-04T07:50:47.380578+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-03T06:58:56+00:00",
-  "cycles": 130,
+  "last_cycle": "2026-12-04T07:48:30+00:00",
+  "cycles": 131,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -64,11 +64,12 @@
    "2026-11-30": 1,
    "2026-12-01": 1,
    "2026-12-02": 1,
-   "2026-12-03": 1
+   "2026-12-03": 1,
+   "2026-12-04": 1
   },
-  "cycles_30d": 61,
+  "cycles_30d": 60,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 43,
+  "distinct_snapshots": 44,
   "failures": [
    {
     "run_id": 46792188625,
@@ -520,21 +521,49 @@
  },
  "totals": {
   "datasets": 223,
-  "resources": 1635,
+  "resources": 1652,
   "organizations": 32,
-  "prov_events": 78,
-  "prov_records": 78,
-  "critical": 15,
+  "prov_events": 80,
+  "prov_records": 80,
+  "critical": 16,
   "datasets_changed": 14,
   "by_type": {
+   "CONTENT_MOD": 64,
+   "SCHEMA_DRIFT": 16,
    "NEW": 4,
-   "CONTENT_MOD": 63,
    "REMOVED": 4,
-   "SCHEMA_DRIFT": 15,
    "NOT_FINGERPRINTED": 13
   }
  },
  "events": [
+  {
+   "when": "2026-12-04T07:48:30+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-04T07:48:30+00:00",
+   "type": "SCHEMA_DRIFT",
+   "severity": "CRITICAL",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "30 resource(s) added; 13 resource(s) removed; declared format CSV → ZIP; resource renamed; file size updated; file date updated; resource descriptions edited",
+   "summary_pt": "30 recurso(s) adicionado(s); 13 recurso(s) removido(s); formato declarado CSV → ZIP; recurso renomeado; tamanho do arquivo atualizado; data do arquivo atualizada; descrições dos recursos editadas",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-03T06:58:56+00:00",
    "type": "NEW",
@@ -1942,6 +1971,32 @@
  ],
  "datasets": [
   {
+   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "organization": "Secretaria de Saúde",
+   "resources": 9,
+   "metadata_modified": "2026-12-03T10:04:08.357526",
+   "prov_records": 26,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
+   "changes": 26,
+   "last_change": "2026-12-04T07:48:30+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 53,
+   "metadata_modified": "2026-12-04T00:43:19.119634",
+   "prov_records": 17,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 17,
+   "last_change": "2026-12-04T07:48:30+00:00",
+   "last_type": "SCHEMA_DRIFT"
+  },
+  {
    "id": "dca76666-842e-48cb-b005-6670d7212b46",
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2026",
    "title": "Serviço de Atendimento Móvel de Urgência - SAMU 2026",
@@ -1981,19 +2036,6 @@
    "last_type": "CONTENT_MOD"
   },
   {
-   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
-   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
-   "organization": "Secretaria de Saúde",
-   "resources": 9,
-   "metadata_modified": "2026-12-02T10:02:58.417869",
-   "prov_records": 25,
-   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 25,
-   "last_change": "2026-12-03T06:58:56+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
    "id": "3442510c-c85a-4271-bd2d-49cdff392459",
    "name": "empresas-da-cidade-do-recife",
    "title": "Empresas da Cidade do Recife",
@@ -2003,19 +2045,6 @@
    "prov_records": 3,
    "prov_log": "3442510c-c85a-4271-bd2d-49cdff392459.jsonld",
    "changes": 3,
-   "last_change": "2026-12-03T06:58:56+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 36,
-   "metadata_modified": "2026-12-02T11:00:58.326127",
-   "prov_records": 16,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 16,
    "last_change": "2026-12-03T06:58:56+00:00",
    "last_type": "CONTENT_MOD"
   },
@@ -4842,7 +4871,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1635
+  "dados.recife.pe.gov.br:443": 1652
  },
  "urls_without_host": [],
  "relocations": [

@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 78 (15 critical)
+- **Changes recorded as PROV events:** 80 (16 critical)
 - **New datasets:** 4
-- **Last change detected:** 2026-12-03 06:58 UTC
+- **Last change detected:** 2026-12-04 07:48 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 9 | 1 | 1 |
+| 2026-12 | 11 | 2 | 1 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-04 07:48 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
+| 2026-12-04 07:48 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `SCHEMA_DRIFT` | 30 resource(s) added; 13 resource(s) removed; declared format CSV → ZIP; resource renamed; file size updated; file date updated; resource descriptions edited | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-03 06:58 | [Telecentros](https://dados.recife.pe.gov.br/dataset/telecentros) | `NEW` | Dataset published (1 resources) |  |
 | 2026-12-03 06:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2026](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2026) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/dca76666-842e-48cb-b005-6670d7212b46.jsonld) |
 | 2026-12-03 06:58 | [Imposto sobre Transmissão de Bens Imóveis (ITBI)](https://dados.recife.pe.gov.br/dataset/imposto-sobre-transmissao-de-bens-imoveis-itbi) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/ae32808e-ab98-4fe4-bacf-a72b2ac14551.jsonld) |
