@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T07:31:54.614846+00:00",
+ "generated_at": "2026-12-05T20:23:26.557962+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-05T07:29:52+00:00",
-  "cycles": 133,
+  "last_cycle": "2026-12-05T20:20:22+00:00",
+  "cycles": 134,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -66,11 +66,11 @@
    "2026-12-02": 1,
    "2026-12-03": 1,
    "2026-12-04": 2,
-   "2026-12-05": 1
+   "2026-12-05": 2
   },
   "cycles_30d": 59,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 45,
+  "distinct_snapshots": 46,
   "failures": [
    {
     "run_id": 47421118203,
@@ -540,12 +540,12 @@
   "datasets": 223,
   "resources": 1653,
   "organizations": 32,
-  "prov_events": 85,
-  "prov_records": 85,
+  "prov_events": 86,
+  "prov_records": 86,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
-   "CONTENT_MOD": 68,
+   "CONTENT_MOD": 69,
    "SCHEMA_DRIFT": 17,
    "NEW": 4,
    "REMOVED": 4,
@@ -553,6 +553,20 @@
   }
  },
  "events": [
+  {
+   "when": "2026-12-05T20:20:22+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-04T20:41:31+00:00",
    "type": "CONTENT_MOD",
@@ -2058,6 +2072,19 @@
  ],
  "datasets": [
   {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 54,
+   "metadata_modified": "2026-12-05T11:01:18.423439",
+   "prov_records": 19,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 19,
+   "last_change": "2026-12-05T20:20:22+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
    "id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
    "name": "licenciamento-urbanistico",
    "title": "Licenciamento Urbanístico",
@@ -2108,19 +2135,6 @@
    "changes": 27,
    "last_change": "2026-12-04T20:41:31+00:00",
    "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 54,
-   "metadata_modified": "2026-12-04T17:43:04.282225",
-   "prov_records": 18,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 18,
-   "last_change": "2026-12-04T20:41:31+00:00",
-   "last_type": "SCHEMA_DRIFT"
   },
   {
    "id": "dca76666-842e-48cb-b005-6670d7212b46",
