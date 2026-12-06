@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T20:23:26.557962+00:00",
+ "generated_at": "2026-12-06T07:27:04.255500+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-05T20:20:22+00:00",
-  "cycles": 134,
+  "last_cycle": "2026-12-06T07:16:53+00:00",
+  "cycles": 135,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -66,11 +66,12 @@
    "2026-12-02": 1,
    "2026-12-03": 1,
    "2026-12-04": 2,
-   "2026-12-05": 2
+   "2026-12-05": 2,
+   "2026-12-06": 1
   },
   "cycles_30d": 59,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 46,
+  "distinct_snapshots": 47,
   "failures": [
    {
     "run_id": 47421118203,
@@ -534,25 +535,56 @@
    "unknown": 15,
    "portal_down": 2
   },
-  "unread_last_cycle": []
+  "unread_last_cycle": [
+   "acoes-e-programas-para-emprego-e-renda",
+   "agremiacoes-carnavalescas"
+  ]
  },
  "totals": {
-  "datasets": 223,
-  "resources": 1653,
-  "organizations": 32,
+  "datasets": 221,
+  "resources": 1647,
+  "organizations": 31,
   "prov_events": 86,
   "prov_records": 86,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "REMOVED": 6,
    "CONTENT_MOD": 69,
    "SCHEMA_DRIFT": 17,
    "NEW": 4,
-   "REMOVED": 4,
    "NOT_FINGERPRINTED": 13
   }
  },
  "events": [
+  {
+   "when": "2026-12-06T07:16:53+00:00",
+   "type": "REMOVED",
+   "severity": "WARNING",
+   "dataset_id": "4d8ed130-ebb4-4dee-99db-54bdfe2c5085",
+   "name": "acoes-e-programas-para-emprego-e-renda",
+   "title": "Ações e programas para emprego e renda",
+   "summary": "Dataset no longer listed",
+   "summary_pt": "Conjunto deixou de ser listado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-06T07:16:53+00:00",
+   "type": "REMOVED",
+   "severity": "WARNING",
+   "dataset_id": "9557d115-3793-42a0-97a2-0e783c190549",
+   "name": "agremiacoes-carnavalescas",
+   "title": "Agremiações Carnavalescas",
+   "summary": "Dataset no longer listed",
+   "summary_pt": "Conjunto deixou de ser listado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-05T20:20:22+00:00",
    "type": "CONTENT_MOD",
@@ -4776,19 +4808,6 @@
    "last_type": null
   },
   {
-   "id": "4d8ed130-ebb4-4dee-99db-54bdfe2c5085",
-   "name": "acoes-e-programas-para-emprego-e-renda",
-   "title": "Ações e programas para emprego e renda",
-   "organization": "SECRETARIA DE TRABALHO E QUALIFICAÇÃO PROFISSIONAL",
-   "resources": 3,
-   "metadata_modified": "2026-03-04T10:50:59.011483",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
    "id": "ac38cabc-0885-4ba6-981c-c90cd4e71118",
    "name": "autos-de-infracao-ambiental",
    "title": "Autos de infração ambiental",
@@ -4860,19 +4879,6 @@
    "organization": "Secretaria de Educação",
    "resources": 6,
    "metadata_modified": "2026-03-02T13:47:34.803146",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
-   "id": "9557d115-3793-42a0-97a2-0e783c190549",
-   "name": "agremiacoes-carnavalescas",
-   "title": "Agremiações Carnavalescas",
-   "organization": "Fundação de Cultura",
-   "resources": 3,
-   "metadata_modified": "2026-03-02T13:45:54.713298",
    "prov_records": 0,
    "prov_log": null,
    "changes": 0,
@@ -4972,7 +4978,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1653
+  "dados.recife.pe.gov.br:443": 1647
  },
  "urls_without_host": [],
  "relocations": [

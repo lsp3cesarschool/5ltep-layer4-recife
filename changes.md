@@ -6,10 +6,10 @@ PROV-DM records; do not edit by hand. Times are UTC (detection time, i.e., the
 first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
-- **Datasets in the latest snapshot:** 223
+- **Datasets in the latest snapshot:** 221
 - **Changes recorded as PROV events:** 86 (17 critical)
 - **New datasets:** 4
-- **Last change detected:** 2026-12-05 20:20 UTC
+- **Last change detected:** 2026-12-06 07:16 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -28,6 +28,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-06 07:16 | [Ações e programas para emprego e renda](https://dados.recife.pe.gov.br/dataset/acoes-e-programas-para-emprego-e-renda) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-06 07:16 | [Agremiações Carnavalescas](https://dados.recife.pe.gov.br/dataset/agremiacoes-carnavalescas) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-05 20:20 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-04 20:41 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
 | 2026-12-04 20:41 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
