@@ -6,10 +6,10 @@ PROV-DM records; do not edit by hand. Times are UTC (detection time, i.e., the
 first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
-- **Datasets in the latest snapshot:** 221
-- **Changes recorded as PROV events:** 86 (17 critical)
-- **New datasets:** 4
-- **Last change detected:** 2026-12-06 07:16 UTC
+- **Datasets in the latest snapshot:** 223
+- **Changes recorded as PROV events:** 87 (17 critical)
+- **New datasets:** 6
+- **Last change detected:** 2026-12-06 20:21 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 17 | 3 | 1 |
+| 2026-12 | 18 | 3 | 3 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,9 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-06 20:21 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
+| 2026-12-06 20:21 | [Ações e programas para emprego e renda](https://dados.recife.pe.gov.br/dataset/acoes-e-programas-para-emprego-e-renda) | `NEW` | Dataset published (3 resources) |  |
+| 2026-12-06 20:21 | [Agremiações Carnavalescas](https://dados.recife.pe.gov.br/dataset/agremiacoes-carnavalescas) | `NEW` | Dataset published (3 resources) |  |
 | 2026-12-06 07:16 | [Ações e programas para emprego e renda](https://dados.recife.pe.gov.br/dataset/acoes-e-programas-para-emprego-e-renda) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-06 07:16 | [Agremiações Carnavalescas](https://dados.recife.pe.gov.br/dataset/agremiacoes-carnavalescas) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-05 20:20 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
