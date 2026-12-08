@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T01:51:43.317741+00:00",
+ "generated_at": "2026-12-08T18:08:16.758725+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-08T01:50:35+00:00",
-  "cycles": 138,
+  "last_cycle": "2026-12-08T18:06:37+00:00",
+  "cycles": 139,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -69,11 +69,11 @@
    "2026-12-05": 2,
    "2026-12-06": 2,
    "2026-12-07": 1,
-   "2026-12-08": 1
+   "2026-12-08": 2
   },
-  "cycles_30d": 58,
+  "cycles_30d": 57,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 49,
+  "distinct_snapshots": 50,
   "failures": [
    {
     "run_id": 47421118203,
@@ -543,19 +543,47 @@
   "datasets": 223,
   "resources": 1653,
   "organizations": 32,
-  "prov_events": 92,
-  "prov_records": 92,
+  "prov_events": 94,
+  "prov_records": 94,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "CONTENT_MOD": 77,
    "NOT_FINGERPRINTED": 21,
-   "CONTENT_MOD": 75,
    "NEW": 6,
    "REMOVED": 6,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-08T18:06:37+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-08T18:06:37+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-08T01:50:35+00:00",
    "type": "NOT_FINGERPRINTED",
@@ -2327,6 +2355,32 @@
  ],
  "datasets": [
   {
+   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "organization": "Secretaria de Saúde",
+   "resources": 9,
+   "metadata_modified": "2026-12-08T10:02:44.501687",
+   "prov_records": 29,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
+   "changes": 29,
+   "last_change": "2026-12-08T18:06:37+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 54,
+   "metadata_modified": "2026-12-08T11:01:19.486945",
+   "prov_records": 22,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 22,
+   "last_change": "2026-12-08T18:06:37+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
    "id": "d4516dbf-cd9e-4ef9-853c-7d0c4b993c52",
    "name": "situacao-final-dos-alunos-por-periodo-letivo",
    "title": "Situação final dos alunos por período letivo",
@@ -2444,19 +2498,6 @@
    "last_type": "NOT_FINGERPRINTED"
   },
   {
-   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
-   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
-   "organization": "Secretaria de Saúde",
-   "resources": 9,
-   "metadata_modified": "2026-12-07T10:02:56.648873",
-   "prov_records": 28,
-   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 28,
-   "last_change": "2026-12-08T01:50:35+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
    "id": "3442510c-c85a-4271-bd2d-49cdff392459",
    "name": "empresas-da-cidade-do-recife",
    "title": "Empresas da Cidade do Recife",
@@ -2468,19 +2509,6 @@
    "changes": 4,
    "last_change": "2026-12-08T01:50:35+00:00",
    "last_type": "NOT_FINGERPRINTED"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 54,
-   "metadata_modified": "2026-12-07T11:01:38.556485",
-   "prov_records": 21,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 21,
-   "last_change": "2026-12-08T01:50:35+00:00",
-   "last_type": "CONTENT_MOD"
   },
   {
    "id": "077c537f-49ef-47e6-b2bf-410f971dcd68",
