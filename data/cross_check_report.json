@@ -1,11 +1,11 @@
 {
-  "status": "IN_SYNC",
-  "checked_at": "2026-12-10T18:42:32.092123+00:00",
-  "duration_seconds": 123.22,
+  "status": "STALE",
+  "checked_at": "2026-12-11T20:13:27.456631+00:00",
+  "duration_seconds": 1087.0,
   "portal_url": "https://dados.recife.pe.gov.br",
-  "snapshot_run_id": "20261210T141657Z",
-  "snapshot_file": "snapshot_20261210T141657Z.json",
-  "snapshot_age_hours": 4.43,
+  "snapshot_run_id": "20261211T090653Z",
+  "snapshot_file": "snapshot_20261211T090653Z.json",
+  "snapshot_age_hours": 11.11,
   "monitor_tolerance_hours": 7,
   "coverage_ratio": 1.0,
   "min_coverage_ratio": 0.9,
@@ -16,6 +16,23 @@
     "added": [],
     "removed": []
   },
-  "modified": [],
+  "modified": [
+    {
+      "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+      "name": "diario-oficial",
+      "snapshot_metadata_modified": "2026-12-10T11:01:19.824249",
+      "live_metadata_modified": "2026-12-11T11:01:25.852805",
+      "snapshot_num_resources": 54,
+      "live_num_resources": 54
+    },
+    {
+      "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+      "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+      "snapshot_metadata_modified": "2026-12-10T10:02:43.602585",
+      "live_metadata_modified": "2026-12-11T10:03:22.937558",
+      "snapshot_num_resources": 9,
+      "live_num_resources": 9
+    }
+  ],
   "errors": []
 }
