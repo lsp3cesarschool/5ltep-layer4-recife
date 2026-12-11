@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T14:18:16.002744+00:00",
+ "generated_at": "2026-12-11T09:13:45.573259+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-10T14:16:57+00:00",
-  "cycles": 142,
+  "last_cycle": "2026-12-11T09:06:53+00:00",
+  "cycles": 143,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -71,11 +71,12 @@
    "2026-12-07": 1,
    "2026-12-08": 2,
    "2026-12-09": 2,
-   "2026-12-10": 1
+   "2026-12-10": 1,
+   "2026-12-11": 1
   },
-  "cycles_30d": 56,
+  "cycles_30d": 54,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 52,
+  "distinct_snapshots": 53,
   "failures": [
    {
     "run_id": 47421118203,
@@ -550,14 +551,84 @@
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "NOT_FINGERPRINTED": 26,
    "CONTENT_MOD": 84,
-   "NOT_FINGERPRINTED": 21,
    "NEW": 6,
    "REMOVED": 6,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-11T09:06:53+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
+   "name": "licenciamento-urbanistico",
+   "title": "Licenciamento Urbanístico",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-11T09:06:53+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
+   "name": "licenciamento-sanitario",
+   "title": "Licenciamento Sanitário",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-11T09:06:53+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
+   "name": "licenciamento-ambiental",
+   "title": "Licenciamento Ambiental",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-11T09:06:53+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-11T09:06:53+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-10T14:16:57+00:00",
    "type": "CONTENT_MOD",
@@ -2463,9 +2534,9 @@
    "metadata_modified": "2026-12-10T13:12:22.163126",
    "prov_records": 7,
    "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld",
-   "changes": 7,
-   "last_change": "2026-12-10T14:16:57+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 8,
+   "last_change": "2026-12-11T09:06:53+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
@@ -2476,9 +2547,9 @@
    "metadata_modified": "2026-12-10T13:17:20.908905",
    "prov_records": 7,
    "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld",
-   "changes": 7,
-   "last_change": "2026-12-10T14:16:57+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 8,
+   "last_change": "2026-12-11T09:06:53+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
@@ -2489,9 +2560,9 @@
    "metadata_modified": "2026-12-10T13:11:16.369049",
    "prov_records": 8,
    "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld",
-   "changes": 8,
-   "last_change": "2026-12-10T14:16:57+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 9,
+   "last_change": "2026-12-11T09:06:53+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
@@ -2502,9 +2573,9 @@
    "metadata_modified": "2026-12-10T10:02:43.602585",
    "prov_records": 31,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 31,
-   "last_change": "2026-12-10T14:16:57+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 32,
+   "last_change": "2026-12-11T09:06:53+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
@@ -2515,9 +2586,9 @@
    "metadata_modified": "2026-12-10T11:01:19.824249",
    "prov_records": 24,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 24,
-   "last_change": "2026-12-10T14:16:57+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 25,
+   "last_change": "2026-12-11T09:06:53+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "d4516dbf-cd9e-4ef9-853c-7d0c4b993c52",
