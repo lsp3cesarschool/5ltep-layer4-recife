@@ -6,10 +6,10 @@ PROV-DM records; do not edit by hand. Times are UTC (detection time, i.e., the
 first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
-- **Datasets in the latest snapshot:** 222
-- **Changes recorded as PROV events:** 106 (17 critical)
+- **Datasets in the latest snapshot:** 172
+- **Changes recorded as PROV events:** 107 (17 critical)
 - **New datasets:** 6
-- **Last change detected:** 2026-12-12 05:45 UTC
+- **Last change detected:** 2026-12-12 21:58 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 37 | 3 | 3 |
+| 2026-12 | 38 | 3 | 3 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,57 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2026](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2026) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2025](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2025) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2022](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2022) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2021](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2021) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Unidades UBT e USF por Logradouro](https://dados.recife.pe.gov.br/dataset/unidades-ubt-e-usf-por-logradouro) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Unidades Básica de Saúde](https://dados.recife.pe.gov.br/dataset/unidades-basica-de-saude) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2024](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2024) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2022](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2022) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2018](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2018) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU - 2014](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2014) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU - 2013](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2013) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU - 2012](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2012) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Roteiro de Coleta](https://dados.recife.pe.gov.br/dataset/roteiro-de-coleta) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Relação de pessoas vacinadas - Covid 19](https://dados.recife.pe.gov.br/dataset/relacao-de-pessoas-vacinadas-covid-19) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Público Recebido nos equipamentos Culturais públicos](https://dados.recife.pe.gov.br/dataset/atendimentos_cultura) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Próprios municipais](https://dados.recife.pe.gov.br/dataset/proprios-municipais) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Projetos fomentados](https://dados.recife.pe.gov.br/dataset/projetos-fomentados) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Pontos de coleta seletiva e resíduos](https://dados.recife.pe.gov.br/dataset/pontos-de-coleta-seletiva) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Pesquisa Origem-Destino Metropolitana 2018](https://dados.recife.pe.gov.br/dataset/pesquisa-origemdestino-metropolitana-2018) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Pesagem de Coletas de Resíduos](https://dados.recife.pe.gov.br/dataset/pesagem-de-coletas-de-residuos) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Perfil das Pessoas Vacinadas - Covid-19](https://dados.recife.pe.gov.br/dataset/perfil-das-pessoas-vacinadas-covid-19) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Parques e praças](https://dados.recife.pe.gov.br/dataset/parques-e-pracas) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Parcerias público-privadas e concessões](https://dados.recife.pe.gov.br/dataset/parcerias-publico-privadas-e-concessoes) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Outorga onerosa do direito de construir](https://dados.recife.pe.gov.br/dataset/outorga-onerosa-do-direito-de-construir) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Operações](https://dados.recife.pe.gov.br/dataset/operacoes) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Ocorrencias](https://dados.recife.pe.gov.br/dataset/ocorrencias) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Núcleos urbanizados](https://dados.recife.pe.gov.br/dataset/nucleos-urbanizados) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Mãe Coruja](https://dados.recife.pe.gov.br/dataset/mae-coruja) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Leis, Decretos e Portarias Municipais](https://dados.recife.pe.gov.br/dataset/leis-municipais) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Imóvel de Proteção de Área Verde (IPAV)](https://dados.recife.pe.gov.br/dataset/imovel-de-protecao-de-area-verde-ipav) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Imposto Predial e Territorial Urbano (IPTU)](https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Hospitais](https://dados.recife.pe.gov.br/dataset/hospitais) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Gestão de Dados Abertos](https://dados.recife.pe.gov.br/dataset/gestao-de-dados-abertos) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Faixas Marginais dos recursos hídricos](https://dados.recife.pe.gov.br/dataset/faixas-marginais-dos-recursos-hidricos) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Efetivo da Defesa Civil](https://dados.recife.pe.gov.br/dataset/efetivo-da-defesa-civil) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
+| 2026-12-12 21:58 | [Destinação de resíduos sólidos](https://dados.recife.pe.gov.br/dataset/destinacao-de-residuos-solidos) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Demanda na Educação Infantil (0 a 3 anos) e de Jovens e Adultos (EJA)](https://dados.recife.pe.gov.br/dataset/demanda-na-educacao-infantil-0-a-3-anos-e-de-jovens-e-adultos-eja) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Consultas e procedimentos de saúde](https://dados.recife.pe.gov.br/dataset/consultas-e-procedimentos-de-saude) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Censo Socioassistencial 2024](https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Censo Escolar 2015](https://dados.recife.pe.gov.br/dataset/censo-escolar-2015) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Censo Escolar 2012](https://dados.recife.pe.gov.br/dataset/censo-escolar-2012) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Censo Escolar 2009](https://dados.recife.pe.gov.br/dataset/censo-escolar-2009) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Casos de Dengue, Zika e Chikungunya](https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Casos Leves – Covid-19](https://dados.recife.pe.gov.br/dataset/casos-leves-covid-19) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Calçadas Recuperadas da Cidade do Recife](https://dados.recife.pe.gov.br/dataset/calcadas-recuperadas-da-cidade-do-recife) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Ações e programas para emprego e renda](https://dados.recife.pe.gov.br/dataset/acoes-e-programas-para-emprego-e-renda) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Atendimentos](https://dados.recife.pe.gov.br/dataset/atendimentos_turismo) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Ambulatórios](https://dados.recife.pe.gov.br/dataset/ambulatorios) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Alunos matriculados](https://dados.recife.pe.gov.br/dataset/alunos-matriculados-2023) | `REMOVED` | Dataset no longer listed |  |
+| 2026-12-12 21:58 | [Acidentes de Trânsito com Vítimas 2015](https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-vitimas-2015) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 05:45 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2016](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2016) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 05:45 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | 1 resource URL(s) changed; file size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
 | 2026-12-12 05:45 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | 1 resource URL(s) changed; file size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
