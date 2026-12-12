@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T09:13:45.573259+00:00",
+ "generated_at": "2026-12-12T06:08:23.014884+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-11T09:06:53+00:00",
-  "cycles": 143,
+  "last_cycle": "2026-12-12T05:45:18+00:00",
+  "cycles": 144,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -72,11 +72,12 @@
    "2026-12-08": 2,
    "2026-12-09": 2,
    "2026-12-10": 1,
-   "2026-12-11": 1
+   "2026-12-11": 1,
+   "2026-12-12": 1
   },
-  "cycles_30d": 54,
+  "cycles_30d": 53,
   "max_gap_hours_30d": 28.9,
-  "distinct_snapshots": 53,
+  "distinct_snapshots": 54,
   "failures": [
    {
     "run_id": 47421118203,
@@ -540,25 +541,111 @@
    "unknown": 15,
    "portal_down": 2
   },
-  "unread_last_cycle": []
+  "unread_last_cycle": [
+   "velocidade-das-vias-quantitativo-por-velocidade-media-2016"
+  ]
  },
  "totals": {
-  "datasets": 223,
-  "resources": 1653,
+  "datasets": 222,
+  "resources": 1649,
   "organizations": 32,
-  "prov_events": 101,
-  "prov_records": 101,
+  "prov_events": 106,
+  "prov_records": 106,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "REMOVED": 7,
+   "CONTENT_MOD": 89,
    "NOT_FINGERPRINTED": 26,
-   "CONTENT_MOD": 84,
    "NEW": 6,
-   "REMOVED": 6,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-12T05:45:18+00:00",
+   "type": "REMOVED",
+   "severity": "WARNING",
+   "dataset_id": "0f28d7b8-bf6e-438a-932f-5da04d477c5d",
+   "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+   "title": "Velocidade das Vias - Quantitativo por Velocidade Média - 2016",
+   "summary": "Dataset no longer listed",
+   "summary_pt": "Conjunto deixou de ser listado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-12T05:45:18+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
+   "name": "licenciamento-urbanistico",
+   "title": "Licenciamento Urbanístico",
+   "summary": "1 resource URL(s) changed; file size updated; file date updated",
+   "summary_pt": "1 URL(s) de recurso alterada(s); tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld"
+  },
+  {
+   "when": "2026-12-12T05:45:18+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
+   "name": "licenciamento-sanitario",
+   "title": "Licenciamento Sanitário",
+   "summary": "1 resource URL(s) changed; file size updated; file date updated",
+   "summary_pt": "1 URL(s) de recurso alterada(s); tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld"
+  },
+  {
+   "when": "2026-12-12T05:45:18+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
+   "name": "licenciamento-ambiental",
+   "title": "Licenciamento Ambiental",
+   "summary": "1 resource URL(s) changed; file size updated; file date updated",
+   "summary_pt": "1 URL(s) de recurso alterada(s); tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld"
+  },
+  {
+   "when": "2026-12-12T05:45:18+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-12T05:45:18+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-11T09:06:53+00:00",
    "type": "NOT_FINGERPRINTED",
@@ -2531,12 +2618,12 @@
    "title": "Licenciamento Urbanístico",
    "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
    "resources": 2,
-   "metadata_modified": "2026-12-10T13:12:22.163126",
-   "prov_records": 7,
+   "metadata_modified": "2026-12-11T22:04:36.814725",
+   "prov_records": 8,
    "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld",
-   "changes": 8,
-   "last_change": "2026-12-11T09:06:53+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 9,
+   "last_change": "2026-12-12T05:45:18+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
@@ -2544,12 +2631,12 @@
    "title": "Licenciamento Sanitário",
    "organization": "Secretaria de Saúde",
    "resources": 2,
-   "metadata_modified": "2026-12-10T13:17:20.908905",
-   "prov_records": 7,
+   "metadata_modified": "2026-12-11T22:05:09.513966",
+   "prov_records": 8,
    "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld",
-   "changes": 8,
-   "last_change": "2026-12-11T09:06:53+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 9,
+   "last_change": "2026-12-12T05:45:18+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
@@ -2557,12 +2644,12 @@
    "title": "Licenciamento Ambiental",
    "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
    "resources": 2,
-   "metadata_modified": "2026-12-10T13:11:16.369049",
-   "prov_records": 8,
+   "metadata_modified": "2026-12-11T22:00:22.703872",
+   "prov_records": 9,
    "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld",
-   "changes": 9,
-   "last_change": "2026-12-11T09:06:53+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 10,
+   "last_change": "2026-12-12T05:45:18+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
@@ -2570,12 +2657,12 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "resources": 9,
-   "metadata_modified": "2026-12-10T10:02:43.602585",
-   "prov_records": 31,
+   "metadata_modified": "2026-12-11T10:03:22.937558",
+   "prov_records": 32,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 32,
-   "last_change": "2026-12-11T09:06:53+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 33,
+   "last_change": "2026-12-12T05:45:18+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
@@ -2583,12 +2670,12 @@
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
    "resources": 54,
-   "metadata_modified": "2026-12-10T11:01:19.824249",
-   "prov_records": 24,
+   "metadata_modified": "2026-12-11T11:01:25.852805",
+   "prov_records": 25,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 25,
-   "last_change": "2026-12-11T09:06:53+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 26,
+   "last_change": "2026-12-12T05:45:18+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "d4516dbf-cd9e-4ef9-853c-7d0c4b993c52",
@@ -3091,19 +3178,6 @@
    "organization": "Autarquia de Trânsito e Transporte Urbano do Recife - CTTU",
    "resources": 4,
    "metadata_modified": "2026-03-06T13:51:34.192736",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
-   "id": "0f28d7b8-bf6e-438a-932f-5da04d477c5d",
-   "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2016",
-   "title": "Velocidade das Vias - Quantitativo por Velocidade Média - 2016",
-   "organization": "Autarquia de Trânsito e Transporte Urbano do Recife - CTTU",
-   "resources": 4,
-   "metadata_modified": "2026-03-06T13:54:01.822081",
    "prov_records": 0,
    "prov_log": null,
    "changes": 0,
@@ -5426,7 +5500,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1653
+  "dados.recife.pe.gov.br:443": 1649
  },
  "urls_without_host": [],
  "relocations": [
