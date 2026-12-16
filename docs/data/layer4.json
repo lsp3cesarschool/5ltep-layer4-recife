@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T10:00:17.519113+00:00",
+ "generated_at": "2026-12-16T05:53:14.762990+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-15T09:58:43+00:00",
-  "cycles": 147,
+  "last_cycle": "2026-12-16T05:51:59+00:00",
+  "cycles": 148,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -75,11 +75,12 @@
    "2026-12-11": 1,
    "2026-12-12": 2,
    "2026-12-13": 1,
-   "2026-12-15": 1
+   "2026-12-15": 1,
+   "2026-12-16": 1
   },
   "cycles_30d": 48,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 57,
+  "distinct_snapshots": 58,
   "failures": [
    {
     "run_id": 49237481958,
@@ -557,19 +558,47 @@
   "datasets": 223,
   "resources": 1653,
   "organizations": 32,
-  "prov_events": 108,
-  "prov_records": 108,
+  "prov_events": 110,
+  "prov_records": 110,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "CONTENT_MOD": 93,
    "NEW": 111,
-   "CONTENT_MOD": 91,
    "REMOVED": 111,
    "NOT_FINGERPRINTED": 27,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-16T05:51:59+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-16T05:51:59+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-15T09:58:43+00:00",
    "type": "NEW",
@@ -5594,11 +5623,24 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "resources": 9,
-   "metadata_modified": "2026-12-14T10:02:51.854813",
-   "prov_records": 33,
+   "metadata_modified": "2026-12-15T10:02:45.306365",
+   "prov_records": 34,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 34,
-   "last_change": "2026-12-15T09:58:43+00:00",
+   "changes": 35,
+   "last_change": "2026-12-16T05:51:59+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 54,
+   "metadata_modified": "2026-12-15T11:01:25.140510",
+   "prov_records": 27,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 29,
+   "last_change": "2026-12-16T05:51:59+00:00",
    "last_type": "CONTENT_MOD"
   },
   {
@@ -6068,19 +6110,6 @@
    "changes": 5,
    "last_change": "2026-12-13T13:12:28+00:00",
    "last_type": "REMOVED"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 54,
-   "metadata_modified": "2026-12-12T11:01:13.847660",
-   "prov_records": 26,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 28,
-   "last_change": "2026-12-13T13:12:28+00:00",
-   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "09ae25d3-7330-4fff-af57-9e9191a4c2f6",

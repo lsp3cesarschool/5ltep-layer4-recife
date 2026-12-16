@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 108 (17 critical)
+- **Changes recorded as PROV events:** 110 (17 critical)
 - **New datasets:** 111
-- **Last change detected:** 2026-12-15 09:58 UTC
+- **Last change detected:** 2026-12-16 05:51 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 39 | 3 | 108 |
+| 2026-12 | 41 | 3 | 108 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-16 05:51 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
+| 2026-12-16 05:51 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-15 09:58 | [Órgãos Municipais](https://dados.recife.pe.gov.br/dataset/orgaos-municipais) | `NEW` | Dataset published (1 resources) |  |
 | 2026-12-15 09:58 | [Área urbana](https://dados.recife.pe.gov.br/dataset/area-urbana) | `NEW` | Dataset published (42 resources) |  |
 | 2026-12-15 09:58 | [Vigilância Sanitária](https://dados.recife.pe.gov.br/dataset/vigilancia-sanitaria) | `NEW` | Dataset published (2 resources) |  |
@@ -226,7 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-12 21:58 | [Efetivo da Defesa Civil](https://dados.recife.pe.gov.br/dataset/efetivo-da-defesa-civil) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-12 21:58 | [Destinação de resíduos sólidos](https://dados.recife.pe.gov.br/dataset/destinacao-de-residuos-solidos) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Demanda na Educação Infantil (0 a 3 anos) e de Jovens e Adultos (EJA)](https://dados.recife.pe.gov.br/dataset/demanda-na-educacao-infantil-0-a-3-anos-e-de-jovens-e-adultos-eja) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Consultas e procedimentos de saúde](https://dados.recife.pe.gov.br/dataset/consultas-e-procedimentos-de-saude) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 357 changes._
+_Showing the latest 200 of 359 changes._
