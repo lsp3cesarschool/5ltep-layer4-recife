@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T12:52:08.723336+00:00",
+ "generated_at": "2026-12-17T21:59:26.948499+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-17T12:50:53+00:00",
-  "cycles": 152,
+  "last_cycle": "2026-12-17T21:58:16+00:00",
+  "cycles": 153,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -77,11 +77,11 @@
    "2026-12-13": 1,
    "2026-12-15": 1,
    "2026-12-16": 3,
-   "2026-12-17": 2
+   "2026-12-17": 3
   },
   "cycles_30d": 50,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 60,
+  "distinct_snapshots": 61,
   "failures": [
    {
     "run_id": 49237481958,
@@ -564,14 +564,42 @@
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "NOT_FINGERPRINTED": 29,
    "CONTENT_MOD": 97,
    "NEW": 111,
    "REMOVED": 111,
-   "NOT_FINGERPRINTED": 27,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-17T21:58:16+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-17T21:58:16+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-17T12:50:53+00:00",
    "type": "CONTENT_MOD",
@@ -5683,9 +5711,9 @@
    "metadata_modified": "2026-12-17T10:02:47.364162",
    "prov_records": 36,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 37,
-   "last_change": "2026-12-17T12:50:53+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 38,
+   "last_change": "2026-12-17T21:58:16+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
@@ -5696,9 +5724,9 @@
    "metadata_modified": "2026-12-17T11:01:29.202463",
    "prov_records": 29,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 31,
-   "last_change": "2026-12-17T12:50:53+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 32,
+   "last_change": "2026-12-17T21:58:16+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "cb5cba0a-1e92-496a-964c-152d4b7377e2",
