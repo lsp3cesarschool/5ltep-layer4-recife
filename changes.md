@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 112 (17 critical)
+- **Changes recorded as PROV events:** 114 (17 critical)
 - **New datasets:** 111
-- **Last change detected:** 2026-12-16 17:01 UTC
+- **Last change detected:** 2026-12-17 12:50 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 43 | 3 | 108 |
+| 2026-12 | 45 | 3 | 108 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-17 12:50 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated; license title changed | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
+| 2026-12-17 12:50 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-16 17:01 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
 | 2026-12-16 17:01 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-16 05:51 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
@@ -226,7 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-12 21:58 | [Imposto Predial e Territorial Urbano (IPTU)](https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Hospitais](https://dados.recife.pe.gov.br/dataset/hospitais) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Gestão de Dados Abertos](https://dados.recife.pe.gov.br/dataset/gestao-de-dados-abertos) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Faixas Marginais dos recursos hídricos](https://dados.recife.pe.gov.br/dataset/faixas-marginais-dos-recursos-hidricos) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Efetivo da Defesa Civil](https://dados.recife.pe.gov.br/dataset/efetivo-da-defesa-civil) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 361 changes._
+_Showing the latest 200 of 363 changes._
