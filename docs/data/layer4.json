@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T12:32:03.879640+00:00",
+ "generated_at": "2026-12-18T21:56:30.960159+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-18T12:30:32+00:00",
-  "cycles": 155,
+  "last_cycle": "2026-12-18T21:51:54+00:00",
+  "cycles": 156,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -78,11 +78,11 @@
    "2026-12-15": 1,
    "2026-12-16": 3,
    "2026-12-17": 3,
-   "2026-12-18": 2
+   "2026-12-18": 3
   },
   "cycles_30d": 51,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 62,
+  "distinct_snapshots": 63,
   "failures": [
    {
     "run_id": 49237481958,
@@ -565,14 +565,28 @@
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "NOT_FINGERPRINTED": 30,
    "CONTENT_MOD": 99,
-   "NOT_FINGERPRINTED": 29,
    "NEW": 111,
    "REMOVED": 111,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-18T21:51:54+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-18T12:30:32+00:00",
    "type": "CONTENT_MOD",
@@ -5732,6 +5746,19 @@
  ],
  "datasets": [
   {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 54,
+   "metadata_modified": "2026-12-18T11:01:33.972129",
+   "prov_records": 30,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 34,
+   "last_change": "2026-12-18T21:51:54+00:00",
+   "last_type": "NOT_FINGERPRINTED"
+  },
+  {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
    "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
@@ -5741,19 +5768,6 @@
    "prov_records": 37,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
    "changes": 39,
-   "last_change": "2026-12-18T12:30:32+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 54,
-   "metadata_modified": "2026-12-18T11:01:33.972129",
-   "prov_records": 30,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 33,
    "last_change": "2026-12-18T12:30:32+00:00",
    "last_type": "CONTENT_MOD"
   },
