@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T04:58:10.590022+00:00",
+ "generated_at": "2026-12-19T11:54:33.276529+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-19T04:56:37+00:00",
-  "cycles": 157,
+  "last_cycle": "2026-12-19T11:53:26+00:00",
+  "cycles": 158,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -79,11 +79,11 @@
    "2026-12-16": 3,
    "2026-12-17": 3,
    "2026-12-18": 3,
-   "2026-12-19": 1
+   "2026-12-19": 2
   },
   "cycles_30d": 52,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 63,
+  "distinct_snapshots": 64,
   "failures": [
    {
     "run_id": 49237481958,
@@ -561,19 +561,33 @@
   "datasets": 223,
   "resources": 1653,
   "organizations": 32,
-  "prov_events": 116,
-  "prov_records": 116,
+  "prov_events": 117,
+  "prov_records": 117,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "CONTENT_MOD": 100,
    "NOT_FINGERPRINTED": 30,
-   "CONTENT_MOD": 99,
    "NEW": 111,
    "REMOVED": 111,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-19T11:53:26+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-18T21:51:54+00:00",
    "type": "NOT_FINGERPRINTED",
@@ -5752,12 +5766,12 @@
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
    "resources": 54,
-   "metadata_modified": "2026-12-18T11:01:33.972129",
-   "prov_records": 30,
+   "metadata_modified": "2026-12-19T11:01:40.724615",
+   "prov_records": 31,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 34,
-   "last_change": "2026-12-18T21:51:54+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 35,
+   "last_change": "2026-12-19T11:53:26+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
