@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T16:56:26.204242+00:00",
+ "generated_at": "2026-12-19T21:11:30.667722+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-19T16:55:17+00:00",
-  "cycles": 159,
+  "last_cycle": "2026-12-19T21:10:13+00:00",
+  "cycles": 160,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -79,11 +79,11 @@
    "2026-12-16": 3,
    "2026-12-17": 3,
    "2026-12-18": 3,
-   "2026-12-19": 3
+   "2026-12-19": 4
   },
   "cycles_30d": 53,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 64,
+  "distinct_snapshots": 65,
   "failures": [
    {
     "run_id": 49237481958,
@@ -566,14 +566,28 @@
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "NOT_FINGERPRINTED": 31,
    "CONTENT_MOD": 100,
-   "NOT_FINGERPRINTED": 30,
    "NEW": 111,
    "REMOVED": 111,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-19T21:10:13+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-19T11:53:26+00:00",
    "type": "CONTENT_MOD",
@@ -5769,9 +5783,9 @@
    "metadata_modified": "2026-12-19T11:01:40.724615",
    "prov_records": 31,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 35,
-   "last_change": "2026-12-19T11:53:26+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 36,
+   "last_change": "2026-12-19T21:10:13+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",

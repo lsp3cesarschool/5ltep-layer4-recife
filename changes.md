@@ -9,7 +9,7 @@ first monitoring cycle that saw the change).
 - **Datasets in the latest snapshot:** 223
 - **Changes recorded as PROV events:** 117 (17 critical)
 - **New datasets:** 111
-- **Last change detected:** 2026-12-19 11:53 UTC
+- **Last change detected:** 2026-12-19 21:10 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -28,6 +28,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-19 21:10 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-19 11:53 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-18 21:51 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-18 12:30 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
@@ -227,6 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-12 21:58 | [Outorga onerosa do direito de construir](https://dados.recife.pe.gov.br/dataset/outorga-onerosa-do-direito-de-construir) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Operações](https://dados.recife.pe.gov.br/dataset/operacoes) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Ocorrencias](https://dados.recife.pe.gov.br/dataset/ocorrencias) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Núcleos urbanizados](https://dados.recife.pe.gov.br/dataset/nucleos-urbanizados) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 369 changes._
+_Showing the latest 200 of 370 changes._
