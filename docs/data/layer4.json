@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T04:47:19.806267+00:00",
+ "generated_at": "2026-12-20T11:59:21.216454+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -86,6 +86,14 @@
   "max_gap_hours_30d": 44.8,
   "distinct_snapshots": 65,
   "failures": [
+   {
+    "run_id": 50622082020,
+    "when": "2026-12-20T11:58:39+00:00",
+    "category": "network",
+    "detail": "ConnectTimeout (dados.recife.pe.gov.br)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 49237481958,
     "when": "2026-12-14T07:42:26+00:00",
@@ -552,7 +560,7 @@
    }
   ],
   "failures_by_category": {
-   "network": 40,
+   "network": 41,
    "unknown": 15,
    "portal_down": 3
   },
