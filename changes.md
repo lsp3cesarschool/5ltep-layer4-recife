@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 117 (17 critical)
+- **Changes recorded as PROV events:** 118 (17 critical)
 - **New datasets:** 111
-- **Last change detected:** 2026-12-19 21:10 UTC
+- **Last change detected:** 2026-12-20 17:12 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 48 | 3 | 108 |
+| 2026-12 | 49 | 3 | 108 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-20 17:12 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-19 21:10 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-19 11:53 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-18 21:51 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
@@ -227,6 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-12 21:58 | [Parcerias público-privadas e concessões](https://dados.recife.pe.gov.br/dataset/parcerias-publico-privadas-e-concessoes) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Outorga onerosa do direito de construir](https://dados.recife.pe.gov.br/dataset/outorga-onerosa-do-direito-de-construir) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Operações](https://dados.recife.pe.gov.br/dataset/operacoes) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Ocorrencias](https://dados.recife.pe.gov.br/dataset/ocorrencias) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 370 changes._
+_Showing the latest 200 of 371 changes._
