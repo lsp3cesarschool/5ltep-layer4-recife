@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T14:09:33.859951+00:00",
+ "generated_at": "2026-12-22T22:58:10.404252+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-22T13:51:34+00:00",
-  "cycles": 167,
+  "last_cycle": "2026-12-22T22:56:42+00:00",
+  "cycles": 168,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -82,11 +82,11 @@
    "2026-12-19": 4,
    "2026-12-20": 3,
    "2026-12-21": 2,
-   "2026-12-22": 2
+   "2026-12-22": 3
   },
   "cycles_30d": 55,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 69,
+  "distinct_snapshots": 70,
   "failures": [
    {
     "run_id": 50622082020,
@@ -566,27 +566,39 @@
    "unknown": 15,
    "portal_down": 3
   },
-  "unread_last_cycle": [
-   "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas"
-  ]
+  "unread_last_cycle": []
  },
  "totals": {
-  "datasets": 222,
-  "resources": 1651,
+  "datasets": 223,
+  "resources": 1653,
   "organizations": 32,
   "prov_events": 122,
   "prov_records": 122,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "NEW": 112,
    "CONTENT_MOD": 105,
    "REMOVED": 112,
    "NOT_FINGERPRINTED": 33,
-   "NEW": 111,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-22T22:56:42+00:00",
+   "type": "NEW",
+   "severity": "INFO",
+   "dataset_id": "a5729275-e566-4c3d-8535-154db5811817",
+   "name": "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas",
+   "title": "Estações de Bikes",
+   "summary": "Dataset published (2 resources)",
+   "summary_pt": "Conjunto publicado (2 recursos)",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-22T13:51:34+00:00",
    "type": "CONTENT_MOD",
@@ -5913,6 +5925,19 @@
    "last_type": "CONTENT_MOD"
   },
   {
+   "id": "a5729275-e566-4c3d-8535-154db5811817",
+   "name": "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas",
+   "title": "Estações de Bikes",
+   "organization": "Autarquia de Trânsito e Transporte Urbano do Recife - CTTU",
+   "resources": 2,
+   "metadata_modified": "2026-03-02T14:27:06.945724",
+   "prov_records": 0,
+   "prov_log": null,
+   "changes": 1,
+   "last_change": "2026-12-22T13:51:34+00:00",
+   "last_type": "REMOVED"
+  },
+  {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
    "name": "diario-oficial",
    "title": "Diário Oficial",
@@ -8787,7 +8812,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1651
+  "dados.recife.pe.gov.br:443": 1653
  },
  "urls_without_host": [],
  "relocations": [
