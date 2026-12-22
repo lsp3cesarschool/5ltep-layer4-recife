@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T00:25:07.354168+00:00",
+ "generated_at": "2026-12-22T14:09:33.859951+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-22T00:23:58+00:00",
-  "cycles": 166,
+  "last_cycle": "2026-12-22T13:51:34+00:00",
+  "cycles": 167,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -82,11 +82,11 @@
    "2026-12-19": 4,
    "2026-12-20": 3,
    "2026-12-21": 2,
-   "2026-12-22": 1
+   "2026-12-22": 2
   },
   "cycles_30d": 55,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 68,
+  "distinct_snapshots": 69,
   "failures": [
    {
     "run_id": 50622082020,
@@ -566,25 +566,69 @@
    "unknown": 15,
    "portal_down": 3
   },
-  "unread_last_cycle": []
+  "unread_last_cycle": [
+   "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas"
+  ]
  },
  "totals": {
-  "datasets": 223,
-  "resources": 1653,
+  "datasets": 222,
+  "resources": 1651,
   "organizations": 32,
-  "prov_events": 120,
-  "prov_records": 120,
+  "prov_events": 122,
+  "prov_records": 122,
   "critical": 17,
   "datasets_changed": 14,
   "by_type": {
+   "CONTENT_MOD": 105,
+   "REMOVED": 112,
    "NOT_FINGERPRINTED": 33,
-   "CONTENT_MOD": 103,
    "NEW": 111,
-   "REMOVED": 111,
    "SCHEMA_DRIFT": 17
   }
  },
  "events": [
+  {
+   "when": "2026-12-22T13:51:34+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-22T13:51:34+00:00",
+   "type": "REMOVED",
+   "severity": "WARNING",
+   "dataset_id": "a5729275-e566-4c3d-8535-154db5811817",
+   "name": "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas",
+   "title": "Estações de Bikes",
+   "summary": "Dataset no longer listed",
+   "summary_pt": "Conjunto deixou de ser listado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2026-12-22T13:51:34+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2026-12-22T00:23:58+00:00",
    "type": "NOT_FINGERPRINTED",
@@ -5861,12 +5905,12 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "resources": 9,
-   "metadata_modified": "2026-12-21T10:03:15.840380",
-   "prov_records": 38,
+   "metadata_modified": "2026-12-22T10:03:04.924001",
+   "prov_records": 39,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 41,
-   "last_change": "2026-12-22T00:23:58+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 42,
+   "last_change": "2026-12-22T13:51:34+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
@@ -5874,12 +5918,12 @@
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
    "resources": 54,
-   "metadata_modified": "2026-12-21T11:01:52.531991",
-   "prov_records": 33,
+   "metadata_modified": "2026-12-22T11:01:49.449130",
+   "prov_records": 34,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 39,
-   "last_change": "2026-12-22T00:23:58+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 40,
+   "last_change": "2026-12-22T13:51:34+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "cb5cba0a-1e92-496a-964c-152d4b7377e2",
@@ -8248,19 +8292,6 @@
    "last_type": null
   },
   {
-   "id": "a5729275-e566-4c3d-8535-154db5811817",
-   "name": "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas",
-   "title": "Estações de Bikes",
-   "organization": "Autarquia de Trânsito e Transporte Urbano do Recife - CTTU",
-   "resources": 2,
-   "metadata_modified": "2026-03-02T14:27:06.945724",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
    "id": "0a319b1a-d4ef-4fdb-9c62-8eb350d9f1b1",
    "name": "especies-de-aves-presentes-no-recife",
    "title": "Espécies de aves presentes no Recife",
@@ -8756,7 +8787,7 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1653
+  "dados.recife.pe.gov.br:443": 1651
  },
  "urls_without_host": [],
  "relocations": [
