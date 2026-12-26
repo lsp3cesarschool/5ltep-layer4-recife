@@ -9,7 +9,7 @@ first monitoring cycle that saw the change).
 - **Datasets in the latest snapshot:** 223
 - **Changes recorded as PROV events:** 128 (17 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-26 12:51 UTC
+- **Last change detected:** 2026-12-26 21:40 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -28,6 +28,8 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-26 21:40 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-26 21:40 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-26 12:51 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-25 13:32 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated; license title changed | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
 | 2026-12-25 13:32 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
@@ -226,7 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2024](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2024) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2022](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2022) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU 2018](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2018) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU - 2014](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2014) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Serviço de Atendimento Móvel de Urgência - SAMU - 2013](https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2013) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 385 changes._
+_Showing the latest 200 of 387 changes._
