@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 131 (17 critical)
+- **Changes recorded as PROV events:** 137 (17 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-28 16:20 UTC
+- **Last change detected:** 2026-12-29 14:53 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 62 | 3 | 109 |
+| 2026-12 | 68 | 3 | 109 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,12 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-29 14:53 | [Servidores](https://dados.recife.pe.gov.br/dataset/servidores) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld) |
+| 2026-12-29 14:53 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
+| 2026-12-29 14:53 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
+| 2026-12-29 14:53 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
+| 2026-12-29 14:53 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated; license title changed | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
+| 2026-12-29 14:53 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-28 16:20 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
 | 2026-12-28 16:20 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2026-12-27 22:06 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
@@ -222,11 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Acidentes de Trânsito com Vítimas 2015](https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-vitimas-2015) | `NEW` | Dataset published (7 resources) |  |
 | 2026-12-13 13:12 | [Acessibilidade](https://dados.recife.pe.gov.br/dataset/acessabilidade) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-13 13:12 | [Academia da Cidade](https://dados.recife.pe.gov.br/dataset/academias-da-cidade) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Academia Recife](https://dados.recife.pe.gov.br/dataset/academia-recife) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2026](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2026) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2025](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2025) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2022](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2022) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Velocidade das Vias - Quantitativo por Velocidade Média - 2021](https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2021) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-12 21:58 | [Unidades UBT e USF por Logradouro](https://dados.recife.pe.gov.br/dataset/unidades-ubt-e-usf-por-logradouro) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 391 changes._
+_Showing the latest 200 of 397 changes._
