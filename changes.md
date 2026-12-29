@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 137 (17 critical)
+- **Changes recorded as PROV events:** 143 (18 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-29 14:53 UTC
+- **Last change detected:** 2026-12-29 23:27 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 68 | 3 | 109 |
+| 2026-12 | 74 | 4 | 109 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,12 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-29 23:27 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
+| 2026-12-29 23:27 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
+| 2026-12-29 23:27 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
+| 2026-12-29 23:27 | [Imposto sobre Transmissão de Bens Imóveis (ITBI)](https://dados.recife.pe.gov.br/dataset/imposto-sobre-transmissao-de-bens-imoveis-itbi) | `SCHEMA_DRIFT` | 1 resource(s) added; resource renamed; file size updated; file date updated; license title changed; resource descriptions edited | [log](provenance_logs/ae32808e-ab98-4fe4-bacf-a72b2ac14551.jsonld) |
+| 2026-12-29 23:27 | [Imposto Predial e Territorial Urbano (IPTU)](https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/4a82b8b9-66a1-441c-aece-dfdf1dbbf994.jsonld) |
+| 2026-12-29 23:27 | [Empresas da Cidade do Recife](https://dados.recife.pe.gov.br/dataset/empresas-da-cidade-do-recife) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/3442510c-c85a-4271-bd2d-49cdff392459.jsonld) |
 | 2026-12-29 14:53 | [Servidores](https://dados.recife.pe.gov.br/dataset/servidores) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld) |
 | 2026-12-29 14:53 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
 | 2026-12-29 14:53 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
@@ -222,11 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Calçadas Recuperadas da Cidade do Recife](https://dados.recife.pe.gov.br/dataset/calcadas-recuperadas-da-cidade-do-recife) | `NEW` | Dataset published (1 resources) |  |
 | 2026-12-13 13:12 | [Ações e programas para emprego e renda](https://dados.recife.pe.gov.br/dataset/acoes-e-programas-para-emprego-e-renda) | `NEW` | Dataset published (3 resources) |  |
 | 2026-12-13 13:12 | [Autos de infração ambiental](https://dados.recife.pe.gov.br/dataset/autos-de-infracao-ambiental) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Atribuição de aulas](https://dados.recife.pe.gov.br/dataset/atribuicao-de-aulas) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Atendimentos](https://dados.recife.pe.gov.br/dataset/atendimentos_turismo) | `NEW` | Dataset published (2 resources) |  |
-| 2026-12-13 13:12 | [Ambulatórios](https://dados.recife.pe.gov.br/dataset/ambulatorios) | `NEW` | Dataset published (2 resources) |  |
-| 2026-12-13 13:12 | [Acidentes de Trânsito com Vítimas 2015](https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-vitimas-2015) | `NEW` | Dataset published (7 resources) |  |
-| 2026-12-13 13:12 | [Acessibilidade](https://dados.recife.pe.gov.br/dataset/acessabilidade) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Academia da Cidade](https://dados.recife.pe.gov.br/dataset/academias-da-cidade) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 397 changes._
+_Showing the latest 200 of 403 changes._
