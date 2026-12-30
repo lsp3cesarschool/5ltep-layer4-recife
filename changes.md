@@ -9,7 +9,7 @@ first monitoring cycle that saw the change).
 - **Datasets in the latest snapshot:** 223
 - **Changes recorded as PROV events:** 150 (19 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-30 14:04 UTC
+- **Last change detected:** 2026-12-30 23:30 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -28,6 +28,17 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-30 23:30 | [Servidores](https://dados.recife.pe.gov.br/dataset/servidores) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Receitas](https://dados.recife.pe.gov.br/dataset/receitas) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Imposto sobre Transmissão de Bens Imóveis (ITBI)](https://dados.recife.pe.gov.br/dataset/imposto-sobre-transmissao-de-bens-imoveis-itbi) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Imposto Predial e Territorial Urbano (IPTU)](https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Empresas da Cidade do Recife](https://dados.recife.pe.gov.br/dataset/empresas-da-cidade-do-recife) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2026-12-30 23:30 | [Despesas Orçamentárias](https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-30 14:04 | [Receitas](https://dados.recife.pe.gov.br/dataset/receitas) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/d620f79b-ab87-42ff-825c-0ce2a25694fe.jsonld) |
 | 2026-12-30 14:04 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
 | 2026-12-30 14:04 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
@@ -217,16 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Cobertura da Terra](https://dados.recife.pe.gov.br/dataset/cobertura-da-terra) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-13 13:12 | [Classificação Nacional de Atividades Econômicas - CNAE](https://dados.recife.pe.gov.br/dataset/classificacao-nacional-de-atividades-economicas-cnae) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-13 13:12 | [Chamados de Sinistros (Acidentes) de Trânsito com e sem vitimas 2015 a 2024](https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Centros de Referências](https://dados.recife.pe.gov.br/dataset/centros-de-referencias) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Centro de Testagem e Aconselhamento em IST/AIDS](https://dados.recife.pe.gov.br/dataset/centro-de-testagem-e-aconselhamento-em-ist-aids) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Centro de Atenção Psicossocial (CAPS)](https://dados.recife.pe.gov.br/dataset/centro-de-atencao-psicossocial-caps) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Censo Socioassistencial 2024](https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024) | `NEW` | Dataset published (41 resources) |  |
-| 2026-12-13 13:12 | [Censo Escolar 2017](https://dados.recife.pe.gov.br/dataset/censo-escolar-2017) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Censo Escolar 2015](https://dados.recife.pe.gov.br/dataset/censo-escolar-2015) | `NEW` | Dataset published (40 resources) |  |
-| 2026-12-13 13:12 | [Censo Escolar 2014](https://dados.recife.pe.gov.br/dataset/censo-escolar-2014) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Censo Escolar 2013](https://dados.recife.pe.gov.br/dataset/censo-escolar-2013) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Censo Escolar 2012](https://dados.recife.pe.gov.br/dataset/censo-escolar-2012) | `NEW` | Dataset published (21 resources) |  |
-| 2026-12-13 13:12 | [Censo Escolar 2009](https://dados.recife.pe.gov.br/dataset/censo-escolar-2009) | `NEW` | Dataset published (21 resources) |  |
-| 2026-12-13 13:12 | [Censo Arbóreo](https://dados.recife.pe.gov.br/dataset/censo-arboreo) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 410 changes._
+_Showing the latest 200 of 421 changes._
