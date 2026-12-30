@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 143 (18 critical)
+- **Changes recorded as PROV events:** 146 (18 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-29 23:27 UTC
+- **Last change detected:** 2026-12-30 06:00 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 74 | 4 | 109 |
+| 2026-12 | 77 | 4 | 109 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,9 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-30 06:00 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
+| 2026-12-30 06:00 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
+| 2026-12-30 06:00 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
 | 2026-12-29 23:27 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
 | 2026-12-29 23:27 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
 | 2026-12-29 23:27 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
@@ -225,8 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Casos Leves – Covid-19](https://dados.recife.pe.gov.br/dataset/casos-leves-covid-19) | `NEW` | Dataset published (4 resources) |  |
 | 2026-12-13 13:12 | [Campanha de Vacinação contra a Influenza 2021](https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-contra-a-influenza-2021) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-13 13:12 | [Campanha de Vacinação contra a Influenza 2020](https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-contra-a-influenza) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Calçadas Recuperadas da Cidade do Recife](https://dados.recife.pe.gov.br/dataset/calcadas-recuperadas-da-cidade-do-recife) | `NEW` | Dataset published (1 resources) |  |
-| 2026-12-13 13:12 | [Ações e programas para emprego e renda](https://dados.recife.pe.gov.br/dataset/acoes-e-programas-para-emprego-e-renda) | `NEW` | Dataset published (3 resources) |  |
-| 2026-12-13 13:12 | [Autos de infração ambiental](https://dados.recife.pe.gov.br/dataset/autos-de-infracao-ambiental) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 403 changes._
+_Showing the latest 200 of 406 changes._
