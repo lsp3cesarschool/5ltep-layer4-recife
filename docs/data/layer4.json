@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T06:01:23.536844+00:00",
+ "generated_at": "2026-12-30T14:05:43.616377+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-30T06:00:23+00:00",
-  "cycles": 189,
+  "last_cycle": "2026-12-30T14:04:35+00:00",
+  "cycles": 190,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -90,11 +90,11 @@
    "2026-12-27": 3,
    "2026-12-28": 2,
    "2026-12-29": 3,
-   "2026-12-30": 1
+   "2026-12-30": 2
   },
   "cycles_30d": 63,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 81,
+  "distinct_snapshots": 82,
   "failures": [
    {
     "run_id": 52636724455,
@@ -588,19 +588,75 @@
   "datasets": 223,
   "resources": 1654,
   "organizations": 32,
-  "prov_events": 146,
-  "prov_records": 146,
-  "critical": 18,
-  "datasets_changed": 14,
+  "prov_events": 150,
+  "prov_records": 150,
+  "critical": 19,
+  "datasets_changed": 16,
   "by_type": {
-   "CONTENT_MOD": 128,
-   "SCHEMA_DRIFT": 18,
+   "CONTENT_MOD": 131,
+   "SCHEMA_DRIFT": 19,
    "NOT_FINGERPRINTED": 36,
    "NEW": 112,
    "REMOVED": 112
   }
  },
  "events": [
+  {
+   "when": "2026-12-30T14:04:35+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "d620f79b-ab87-42ff-825c-0ce2a25694fe",
+   "name": "receitas",
+   "title": "Receitas",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "d620f79b-ab87-42ff-825c-0ce2a25694fe.jsonld"
+  },
+  {
+   "when": "2026-12-30T14:04:35+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2026-12-30T14:04:35+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
+  {
+   "when": "2026-12-30T14:04:35+00:00",
+   "type": "SCHEMA_DRIFT",
+   "severity": "CRITICAL",
+   "dataset_id": "63f7941b-9a1e-4a49-893b-d5f16e2134d8",
+   "name": "despesas-orcamentarias",
+   "title": "Despesas Orçamentárias",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "63f7941b-9a1e-4a49-893b-d5f16e2134d8.jsonld"
+  },
   {
    "when": "2026-12-30T06:00:23+00:00",
    "type": "CONTENT_MOD",
@@ -6306,6 +6362,58 @@
  ],
  "datasets": [
   {
+   "id": "d620f79b-ab87-42ff-825c-0ce2a25694fe",
+   "name": "receitas",
+   "title": "Receitas",
+   "organization": "Secretaria de Finanças",
+   "resources": 27,
+   "metadata_modified": "2026-12-30T13:49:25.530570",
+   "prov_records": 1,
+   "prov_log": "d620f79b-ab87-42ff-825c-0ce2a25694fe.jsonld",
+   "changes": 1,
+   "last_change": "2026-12-30T14:04:35+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "organization": "Secretaria de Saúde",
+   "resources": 9,
+   "metadata_modified": "2026-12-30T10:02:19.136525",
+   "prov_records": 45,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
+   "changes": 49,
+   "last_change": "2026-12-30T14:04:35+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "organization": "Secretaria de Governo e Participação Social",
+   "resources": 54,
+   "metadata_modified": "2026-12-30T11:01:00.611714",
+   "prov_records": 41,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
+   "changes": 49,
+   "last_change": "2026-12-30T14:04:35+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "63f7941b-9a1e-4a49-893b-d5f16e2134d8",
+   "name": "despesas-orcamentarias",
+   "title": "Despesas Orçamentárias",
+   "organization": "Secretaria de Finanças",
+   "resources": 43,
+   "metadata_modified": "2026-12-30T14:03:23.981897",
+   "prov_records": 1,
+   "prov_log": "63f7941b-9a1e-4a49-893b-d5f16e2134d8.jsonld",
+   "changes": 1,
+   "last_change": "2026-12-30T14:04:35+00:00",
+   "last_type": "SCHEMA_DRIFT"
+  },
+  {
    "id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
    "name": "licenciamento-urbanistico",
    "title": "Licenciamento Urbanístico",
@@ -6393,32 +6501,6 @@
    "prov_records": 3,
    "prov_log": "4af3f483-53f6-4e5a-91c4-8d486449e183.jsonld",
    "changes": 4,
-   "last_change": "2026-12-29T14:53:44+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
-   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
-   "organization": "Secretaria de Saúde",
-   "resources": 9,
-   "metadata_modified": "2026-12-29T10:03:15.478059",
-   "prov_records": 44,
-   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 48,
-   "last_change": "2026-12-29T14:53:44+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "title": "Diário Oficial",
-   "organization": "Secretaria de Governo e Participação Social",
-   "resources": 54,
-   "metadata_modified": "2026-12-29T11:01:58.839694",
-   "prov_records": 40,
-   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 48,
    "last_change": "2026-12-29T14:53:44+00:00",
    "last_type": "CONTENT_MOD"
   },
@@ -8373,19 +8455,6 @@
    "last_type": null
   },
   {
-   "id": "d620f79b-ab87-42ff-825c-0ce2a25694fe",
-   "name": "receitas",
-   "title": "Receitas",
-   "organization": "Secretaria de Finanças",
-   "resources": 27,
-   "metadata_modified": "2026-05-29T12:54:51.268319",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
    "id": "50253ce0-3221-40c1-9819-9efd6666c87b",
    "name": "quadro-de-profissionais-necessarios",
    "title": "Quadro de profissionais - Educação",
@@ -8795,19 +8864,6 @@
    "organization": "Secretaria de Ordem Pública e Segurança",
    "resources": 2,
    "metadata_modified": "2026-06-19T18:45:10.039369",
-   "prov_records": 0,
-   "prov_log": null,
-   "changes": 0,
-   "last_change": null,
-   "last_type": null
-  },
-  {
-   "id": "63f7941b-9a1e-4a49-893b-d5f16e2134d8",
-   "name": "despesas-orcamentarias",
-   "title": "Despesas Orçamentárias",
-   "organization": "Secretaria de Finanças",
-   "resources": 43,
-   "metadata_modified": "2026-05-29T16:31:35.044575",
    "prov_records": 0,
    "prov_log": null,
    "changes": 0,

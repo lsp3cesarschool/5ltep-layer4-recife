@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 146 (18 critical)
+- **Changes recorded as PROV events:** 150 (19 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-30 06:00 UTC
+- **Last change detected:** 2026-12-30 14:04 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 77 | 4 | 109 |
+| 2026-12 | 81 | 5 | 109 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,10 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-30 14:04 | [Receitas](https://dados.recife.pe.gov.br/dataset/receitas) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/d620f79b-ab87-42ff-825c-0ce2a25694fe.jsonld) |
+| 2026-12-30 14:04 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
+| 2026-12-30 14:04 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `CONTENT_MOD` | File date updated | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
+| 2026-12-30 14:04 | [Despesas Orçamentárias](https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias) | `SCHEMA_DRIFT` | File size updated; file date updated; license title changed | [log](provenance_logs/63f7941b-9a1e-4a49-893b-d5f16e2134d8.jsonld) |
 | 2026-12-30 06:00 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
 | 2026-12-30 06:00 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
 | 2026-12-30 06:00 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
@@ -224,9 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Censo Escolar 2012](https://dados.recife.pe.gov.br/dataset/censo-escolar-2012) | `NEW` | Dataset published (21 resources) |  |
 | 2026-12-13 13:12 | [Censo Escolar 2009](https://dados.recife.pe.gov.br/dataset/censo-escolar-2009) | `NEW` | Dataset published (21 resources) |  |
 | 2026-12-13 13:12 | [Censo Arbóreo](https://dados.recife.pe.gov.br/dataset/censo-arboreo) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Casos de Dengue, Zika e Chikungunya](https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya) | `NEW` | Dataset published (49 resources) |  |
-| 2026-12-13 13:12 | [Casos Leves – Covid-19](https://dados.recife.pe.gov.br/dataset/casos-leves-covid-19) | `NEW` | Dataset published (4 resources) |  |
-| 2026-12-13 13:12 | [Campanha de Vacinação contra a Influenza 2021](https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-contra-a-influenza-2021) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Campanha de Vacinação contra a Influenza 2020](https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-contra-a-influenza) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 406 changes._
+_Showing the latest 200 of 410 changes._
