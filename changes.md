@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 150 (19 critical)
+- **Changes recorded as PROV events:** 153 (19 critical)
 - **New datasets:** 112
-- **Last change detected:** 2026-12-30 23:30 UTC
+- **Last change detected:** 2026-12-31 06:01 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2026-12 | 81 | 5 | 109 |
+| 2026-12 | 84 | 5 | 109 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
 
@@ -28,6 +28,9 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2026-12-31 06:01 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
+| 2026-12-31 06:01 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
+| 2026-12-31 06:01 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated; license title changed | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
 | 2026-12-30 23:30 | [Servidores](https://dados.recife.pe.gov.br/dataset/servidores) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-30 23:30 | [Receitas](https://dados.recife.pe.gov.br/dataset/receitas) | `NOT_FINGERPRINTED` | License title changed |  |
 | 2026-12-30 23:30 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `NOT_FINGERPRINTED` | License title changed |  |
@@ -225,8 +228,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Distritos Sanitários](https://dados.recife.pe.gov.br/dataset/distritos-sanitarios) | `REMOVED` | Dataset no longer listed |  |
 | 2026-12-13 13:12 | [Demanda na Educação Infantil (0 a 3 anos) e de Jovens e Adultos (EJA)](https://dados.recife.pe.gov.br/dataset/demanda-na-educacao-infantil-0-a-3-anos-e-de-jovens-e-adultos-eja) | `NEW` | Dataset published (1 resources) |  |
 | 2026-12-13 13:12 | [Consultas e procedimentos de saúde](https://dados.recife.pe.gov.br/dataset/consultas-e-procedimentos-de-saude) | `NEW` | Dataset published (5 resources) |  |
-| 2026-12-13 13:12 | [Cobertura da Terra](https://dados.recife.pe.gov.br/dataset/cobertura-da-terra) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Classificação Nacional de Atividades Econômicas - CNAE](https://dados.recife.pe.gov.br/dataset/classificacao-nacional-de-atividades-economicas-cnae) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Chamados de Sinistros (Acidentes) de Trânsito com e sem vitimas 2015 a 2024](https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 421 changes._
+_Showing the latest 200 of 424 changes._
