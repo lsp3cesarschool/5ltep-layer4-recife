@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "verificação cruzada",
- "message": "pendente: 2 divergência(s) · 2026-12-30",
- "color": "yellow"
+ "message": "erro: 0% consultados · 2026-12-31",
+ "color": "red"
 }

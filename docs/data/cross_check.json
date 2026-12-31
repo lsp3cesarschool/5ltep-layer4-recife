@@ -1,40 +1,28 @@
 {
- "status": "PENDING",
- "checked_at": "2026-12-30T11:02:25.867329+00:00",
- "duration_seconds": 123.43,
+ "status": "ERROR",
+ "checked_at": "2026-12-31T11:22:57.941208+00:00",
+ "duration_seconds": 34.92,
  "portal_url": "https://dados.recife.pe.gov.br",
- "snapshot_run_id": "20261230T060023Z",
- "snapshot_file": "snapshot_20261230T060023Z.json",
- "snapshot_age_hours": 5.03,
+ "snapshot_run_id": "20261231T060148Z",
+ "snapshot_file": "snapshot_20261231T060148Z.json",
+ "snapshot_age_hours": 5.35,
  "monitor_tolerance_hours": 7,
- "coverage_ratio": 1.0,
+ "coverage_ratio": 0.0,
  "min_coverage_ratio": 0.9,
  "datasets": {
   "snapshot": 223,
-  "live": 223,
-  "shared": 223,
+  "live": 0,
+  "shared": 0,
   "added": [],
   "removed": []
  },
- "modified": [
+ "modified": [],
+ "errors": [
   {
-   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-   "name": "diario-oficial",
-   "snapshot_metadata_modified": "2026-12-29T11:01:58.839694",
-   "live_metadata_modified": "2026-12-30T11:01:00.611714",
-   "snapshot_num_resources": 54,
-   "live_num_resources": 54
-  },
-  {
-   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
-   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "snapshot_metadata_modified": "2026-12-29T10:03:15.478059",
-   "live_metadata_modified": "2026-12-30T10:02:19.136525",
-   "snapshot_num_resources": 9,
-   "live_num_resources": 9
+   "name": "package_list",
+   "error": "HTTPSConnectionPool(host='dados.recife.pe.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_list (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.recife.pe.gov.br', port=443) at 0x7fc940c22890>, 'Connection to dados.recife.pe.gov.br timed out. (connect timeout=10)'))"
   }
  ],
- "errors": [],
- "sentence": "⏳ **Cross-check pending** — last verified 2026-12-30 11:02 UTC. 2 divergence(s) detected; next monitor run will reconcile (snapshot age 5.0h ≤ 7h tolerance).",
- "sentence_pt": "⏳ **Verificação cruzada pendente** — última verificação em 2026-12-30 11:02 UTC. 2 divergência(s) detectada(s); a próxima execução do monitoramento vai reconciliá-las (snapshot com 5,0 h ≤ tolerância de 7 h)."
+ "sentence": "❌ **Cross-check error** — last attempt 2026-12-31 11:22 UTC; coverage 0% below 90% threshold (1 fetch failure(s)). See `data/cross_check_report.json`.",
+ "sentence_pt": "❌ **Erro na verificação cruzada** — última tentativa em 2026-12-31 11:22 UTC; cobertura de 0%, abaixo do limite de 90% (1 falha(s) de consulta). Veja `data/cross_check_report.json`."
 }
