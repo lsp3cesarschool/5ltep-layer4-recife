@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T23:28:04.154200+00:00",
+ "generated_at": "2027-01-01T06:36:55.167001+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2026-12-31T23:26:58+00:00",
-  "cycles": 194,
+  "last_cycle": "2027-01-01T06:36:01+00:00",
+  "cycles": 195,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -91,11 +91,12 @@
    "2026-12-28": 2,
    "2026-12-29": 3,
    "2026-12-30": 3,
-   "2026-12-31": 3
+   "2026-12-31": 3,
+   "2027-01-01": 1
   },
   "cycles_30d": 66,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 85,
+  "distinct_snapshots": 86,
   "failures": [
    {
     "run_id": 52765879651,
@@ -597,19 +598,89 @@
   "datasets": 223,
   "resources": 1654,
   "organizations": 32,
-  "prov_events": 155,
-  "prov_records": 155,
+  "prov_events": 158,
+  "prov_records": 158,
   "critical": 19,
   "datasets_changed": 16,
   "by_type": {
-   "CONTENT_MOD": 136,
-   "NOT_FINGERPRINTED": 47,
+   "CONTENT_MOD": 139,
+   "NOT_FINGERPRINTED": 49,
    "SCHEMA_DRIFT": 19,
    "NEW": 112,
    "REMOVED": 112
   }
  },
  "events": [
+  {
+   "when": "2027-01-01T06:36:01+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
+   "name": "licenciamento-urbanistico",
+   "title": "Licenciamento Urbanístico",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld"
+  },
+  {
+   "when": "2027-01-01T06:36:01+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
+   "name": "licenciamento-sanitario",
+   "title": "Licenciamento Sanitário",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld"
+  },
+  {
+   "when": "2027-01-01T06:36:01+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
+   "name": "licenciamento-ambiental",
+   "title": "Licenciamento Ambiental",
+   "summary": "File size updated; file date updated",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld"
+  },
+  {
+   "when": "2027-01-01T06:36:01+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2027-01-01T06:36:01+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
   {
    "when": "2026-12-31T14:19:45+00:00",
    "type": "CONTENT_MOD",
@@ -6595,6 +6666,45 @@
  ],
  "datasets": [
   {
+   "id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
+   "name": "licenciamento-urbanistico",
+   "title": "Licenciamento Urbanístico",
+   "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
+   "resources": 2,
+   "metadata_modified": "2027-01-01T05:12:36.301965",
+   "prov_records": 13,
+   "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld",
+   "changes": 15,
+   "last_change": "2027-01-01T06:36:01+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
+   "name": "licenciamento-sanitario",
+   "title": "Licenciamento Sanitário",
+   "organization": "Secretaria de Saúde",
+   "resources": 2,
+   "metadata_modified": "2027-01-01T05:12:40.145864",
+   "prov_records": 13,
+   "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld",
+   "changes": 15,
+   "last_change": "2027-01-01T06:36:01+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
+   "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
+   "name": "licenciamento-ambiental",
+   "title": "Licenciamento Ambiental",
+   "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
+   "resources": 2,
+   "metadata_modified": "2027-01-01T05:12:29.898723",
+   "prov_records": 14,
+   "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld",
+   "changes": 16,
+   "last_change": "2027-01-01T06:36:01+00:00",
+   "last_type": "CONTENT_MOD"
+  },
+  {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
    "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
@@ -6603,9 +6713,9 @@
    "metadata_modified": "2026-12-31T10:02:16.483715",
    "prov_records": 46,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 51,
-   "last_change": "2026-12-31T14:19:45+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 52,
+   "last_change": "2027-01-01T06:36:01+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
@@ -6616,48 +6726,9 @@
    "metadata_modified": "2026-12-31T11:01:01.804500",
    "prov_records": 42,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 51,
-   "last_change": "2026-12-31T14:19:45+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
-   "name": "licenciamento-urbanistico",
-   "title": "Licenciamento Urbanístico",
-   "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
-   "resources": 2,
-   "metadata_modified": "2026-12-31T05:11:03.547217",
-   "prov_records": 12,
-   "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld",
-   "changes": 14,
-   "last_change": "2026-12-31T06:01:48+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
-   "name": "licenciamento-sanitario",
-   "title": "Licenciamento Sanitário",
-   "organization": "Secretaria de Saúde",
-   "resources": 2,
-   "metadata_modified": "2026-12-31T05:11:07.237870",
-   "prov_records": 12,
-   "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld",
-   "changes": 14,
-   "last_change": "2026-12-31T06:01:48+00:00",
-   "last_type": "CONTENT_MOD"
-  },
-  {
-   "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
-   "name": "licenciamento-ambiental",
-   "title": "Licenciamento Ambiental",
-   "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
-   "resources": 2,
-   "metadata_modified": "2026-12-31T05:10:57.414504",
-   "prov_records": 13,
-   "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld",
-   "changes": 15,
-   "last_change": "2026-12-31T06:01:48+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 52,
+   "last_change": "2027-01-01T06:36:01+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
