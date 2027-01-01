@@ -7,9 +7,9 @@ first monitoring cycle that saw the change).
 
 - **Monitored since:** 2026-10-02
 - **Datasets in the latest snapshot:** 223
-- **Changes recorded as PROV events:** 158 (19 critical)
+- **Changes recorded as PROV events:** 160 (20 critical)
 - **New datasets:** 112
-- **Last change detected:** 2027-01-01 06:36 UTC
+- **Last change detected:** 2027-01-01 19:44 UTC
 
 Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 (resources added, removed, renamed or re-formatted; critical), `RETRO_ALTER`
@@ -20,7 +20,7 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Month | PROV events | Critical | New datasets |
 |---|---:|---:|---:|
-| 2027-01 | 3 | 0 | 0 |
+| 2027-01 | 5 | 1 | 0 |
 | 2026-12 | 86 | 5 | 109 |
 | 2026-11 | 50 | 11 | 2 |
 | 2026-10 | 19 | 3 | 1 |
@@ -29,6 +29,11 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 
 | Detected (UTC) | Dataset | Type | What changed | Provenance |
 |---|---|---|---|---|
+| 2027-01-01 19:44 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2027-01-01 19:44 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2027-01-01 19:44 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `NOT_FINGERPRINTED` | License title changed |  |
+| 2027-01-01 19:44 | [Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde](https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude) | `CONTENT_MOD` | File date updated | [log](provenance_logs/c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld) |
+| 2027-01-01 19:44 | [Diário Oficial](https://dados.recife.pe.gov.br/dataset/diario-oficial) | `SCHEMA_DRIFT` | 2 resource(s) added | [log](provenance_logs/12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld) |
 | 2027-01-01 06:36 | [Licenciamento Urbanístico](https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld) |
 | 2027-01-01 06:36 | [Licenciamento Sanitário](https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld) |
 | 2027-01-01 06:36 | [Licenciamento Ambiental](https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental) | `CONTENT_MOD` | File size updated; file date updated | [log](provenance_logs/75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld) |
@@ -224,10 +229,5 @@ Types: `CONTENT_MOD` (content changed with a new timestamp), `SCHEMA_DRIFT`
 | 2026-12-13 13:12 | [Imposto Predial e Territorial Urbano (IPTU)](https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu) | `NEW` | Dataset published (23 resources) |  |
 | 2026-12-13 13:12 | [Hospitais](https://dados.recife.pe.gov.br/dataset/hospitais) | `NEW` | Dataset published (2 resources) |  |
 | 2026-12-13 13:12 | [Guia de Políticas Públicas de Juventude](https://dados.recife.pe.gov.br/dataset/guia-de-politicas-publicas-de-juventude) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Gestão de Dados Abertos](https://dados.recife.pe.gov.br/dataset/gestao-de-dados-abertos) | `NEW` | Dataset published (3 resources) |  |
-| 2026-12-13 13:12 | [GABPE - Processos de aquisições de bens e serviços oriundos de Dispensas ou Inexigibilidades - Covid-19](https://dados.recife.pe.gov.br/dataset/gabpe-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Fiscalização](https://dados.recife.pe.gov.br/dataset/fiscalizacao_sesau) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Faixas e Corredores de ônibus](https://dados.recife.pe.gov.br/dataset/faixas-e-corredores-de-onibus) | `REMOVED` | Dataset no longer listed |  |
-| 2026-12-13 13:12 | [Equipes de Saúde da Família](https://dados.recife.pe.gov.br/dataset/equipes-de-saude-da-familia) | `REMOVED` | Dataset no longer listed |  |
 
-_Showing the latest 200 of 431 changes._
+_Showing the latest 200 of 436 changes._

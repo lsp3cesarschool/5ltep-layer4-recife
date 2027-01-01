@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T06:36:55.167001+00:00",
+ "generated_at": "2027-01-01T19:45:30.317275+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2027-01-01T06:36:01+00:00",
-  "cycles": 195,
+  "last_cycle": "2027-01-01T19:44:26+00:00",
+  "cycles": 196,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -92,11 +92,11 @@
    "2026-12-29": 3,
    "2026-12-30": 3,
    "2026-12-31": 3,
-   "2027-01-01": 1
+   "2027-01-01": 2
   },
-  "cycles_30d": 66,
+  "cycles_30d": 67,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 86,
+  "distinct_snapshots": 87,
   "failures": [
    {
     "run_id": 52765879651,
@@ -596,21 +596,91 @@
  },
  "totals": {
   "datasets": 223,
-  "resources": 1654,
+  "resources": 1656,
   "organizations": 32,
-  "prov_events": 158,
-  "prov_records": 158,
-  "critical": 19,
+  "prov_events": 160,
+  "prov_records": 160,
+  "critical": 20,
   "datasets_changed": 16,
   "by_type": {
-   "CONTENT_MOD": 139,
-   "NOT_FINGERPRINTED": 49,
-   "SCHEMA_DRIFT": 19,
+   "NOT_FINGERPRINTED": 52,
+   "CONTENT_MOD": 140,
+   "SCHEMA_DRIFT": 20,
    "NEW": 112,
    "REMOVED": 112
   }
  },
  "events": [
+  {
+   "when": "2027-01-01T19:44:26+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
+   "name": "licenciamento-urbanistico",
+   "title": "Licenciamento Urbanístico",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2027-01-01T19:44:26+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
+   "name": "licenciamento-sanitario",
+   "title": "Licenciamento Sanitário",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2027-01-01T19:44:26+00:00",
+   "type": "NOT_FINGERPRINTED",
+   "severity": "INFO",
+   "dataset_id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
+   "name": "licenciamento-ambiental",
+   "title": "Licenciamento Ambiental",
+   "summary": "License title changed",
+   "summary_pt": "Título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": null
+  },
+  {
+   "when": "2027-01-01T19:44:26+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
+   "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
+   "summary": "File date updated",
+   "summary_pt": "Data do arquivo atualizada",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld"
+  },
+  {
+   "when": "2027-01-01T19:44:26+00:00",
+   "type": "SCHEMA_DRIFT",
+   "severity": "CRITICAL",
+   "dataset_id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
+   "name": "diario-oficial",
+   "title": "Diário Oficial",
+   "summary": "2 resource(s) added",
+   "summary_pt": "2 recurso(s) adicionado(s)",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld"
+  },
   {
    "when": "2027-01-01T06:36:01+00:00",
    "type": "CONTENT_MOD",
@@ -6674,9 +6744,9 @@
    "metadata_modified": "2027-01-01T05:12:36.301965",
    "prov_records": 13,
    "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld",
-   "changes": 15,
-   "last_change": "2027-01-01T06:36:01+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 16,
+   "last_change": "2027-01-01T19:44:26+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
@@ -6687,9 +6757,9 @@
    "metadata_modified": "2027-01-01T05:12:40.145864",
    "prov_records": 13,
    "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld",
-   "changes": 15,
-   "last_change": "2027-01-01T06:36:01+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 16,
+   "last_change": "2027-01-01T19:44:26+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
@@ -6700,9 +6770,9 @@
    "metadata_modified": "2027-01-01T05:12:29.898723",
    "prov_records": 14,
    "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld",
-   "changes": 16,
-   "last_change": "2027-01-01T06:36:01+00:00",
-   "last_type": "CONTENT_MOD"
+   "changes": 17,
+   "last_change": "2027-01-01T19:44:26+00:00",
+   "last_type": "NOT_FINGERPRINTED"
   },
   {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
@@ -6710,25 +6780,25 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "resources": 9,
-   "metadata_modified": "2026-12-31T10:02:16.483715",
-   "prov_records": 46,
+   "metadata_modified": "2027-01-01T10:02:21.086363",
+   "prov_records": 47,
    "prov_log": "c68396ad-ad0f-4255-a57a-84c97054dd37.jsonld",
-   "changes": 52,
-   "last_change": "2027-01-01T06:36:01+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 53,
+   "last_change": "2027-01-01T19:44:26+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
    "name": "diario-oficial",
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
-   "resources": 54,
-   "metadata_modified": "2026-12-31T11:01:01.804500",
-   "prov_records": 42,
+   "resources": 56,
+   "metadata_modified": "2027-01-01T11:00:13.153606",
+   "prov_records": 43,
    "prov_log": "12578535-6cf0-4097-94fa-ff6ec3d51988.jsonld",
-   "changes": 52,
-   "last_change": "2027-01-01T06:36:01+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 53,
+   "last_change": "2027-01-01T19:44:26+00:00",
+   "last_type": "SCHEMA_DRIFT"
   },
   {
    "id": "4af3f483-53f6-4e5a-91c4-8d486449e183",
@@ -9566,7 +9636,8 @@
   }
  ],
  "hosts_now": {
-  "dados.recife.pe.gov.br:443": 1654
+  "dados.recife.pe.gov.br:443": 1654,
+  "dados.recife.pe.gov.br": 2
  },
  "urls_without_host": [],
  "relocations": [
