@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T19:45:30.317275+00:00",
+ "generated_at": "2027-01-02T05:54:56.544911+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-recife",
  "portal": {
@@ -10,8 +10,8 @@
  },
  "monitoring": {
   "since": "2026-10-02T12:57:26+00:00",
-  "last_cycle": "2027-01-01T19:44:26+00:00",
-  "cycles": 196,
+  "last_cycle": "2027-01-02T05:53:42+00:00",
+  "cycles": 197,
   "cycles_by_day": {
    "2026-10-02": 4,
    "2026-10-03": 4,
@@ -92,12 +92,21 @@
    "2026-12-29": 3,
    "2026-12-30": 3,
    "2026-12-31": 3,
-   "2027-01-01": 2
+   "2027-01-01": 2,
+   "2027-01-02": 1
   },
-  "cycles_30d": 67,
+  "cycles_30d": 68,
   "max_gap_hours_30d": 44.8,
-  "distinct_snapshots": 87,
+  "distinct_snapshots": 88,
   "failures": [
+   {
+    "run_id": 53189832861,
+    "when": "2027-01-01T19:44:15+00:00",
+    "category": "unknown",
+    "detail": "step: Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
+    "step": "Alert on CRITICAL schema change (SCHEMA_DRIFT / RETRO_ALTER)",
+    "source": "actions"
+   },
    {
     "run_id": 52765879651,
     "when": "2026-12-30T14:04:17+00:00",
@@ -589,7 +598,7 @@
   ],
   "failures_by_category": {
    "network": 41,
-   "unknown": 17,
+   "unknown": 18,
    "portal_down": 3
   },
   "unread_last_cycle": []
@@ -598,19 +607,61 @@
   "datasets": 223,
   "resources": 1656,
   "organizations": 32,
-  "prov_events": 160,
-  "prov_records": 160,
+  "prov_events": 163,
+  "prov_records": 163,
   "critical": 20,
   "datasets_changed": 16,
   "by_type": {
+   "CONTENT_MOD": 143,
    "NOT_FINGERPRINTED": 52,
-   "CONTENT_MOD": 140,
    "SCHEMA_DRIFT": 20,
    "NEW": 112,
    "REMOVED": 112
   }
  },
  "events": [
+  {
+   "when": "2027-01-02T05:53:42+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
+   "name": "licenciamento-urbanistico",
+   "title": "Licenciamento Urbanístico",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld"
+  },
+  {
+   "when": "2027-01-02T05:53:42+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
+   "name": "licenciamento-sanitario",
+   "title": "Licenciamento Sanitário",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld"
+  },
+  {
+   "when": "2027-01-02T05:53:42+00:00",
+   "type": "CONTENT_MOD",
+   "severity": "WARNING",
+   "dataset_id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
+   "name": "licenciamento-ambiental",
+   "title": "Licenciamento Ambiental",
+   "summary": "File size updated; file date updated; license title changed",
+   "summary_pt": "Tamanho do arquivo atualizado; data do arquivo atualizada; título da licença alterado",
+   "host_pairs": [],
+   "zip_to_plain": 0,
+   "plain_to_zip": 0,
+   "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld"
+  },
   {
    "when": "2027-01-01T19:44:26+00:00",
    "type": "NOT_FINGERPRINTED",
@@ -6741,12 +6792,12 @@
    "title": "Licenciamento Urbanístico",
    "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
    "resources": 2,
-   "metadata_modified": "2027-01-01T05:12:36.301965",
-   "prov_records": 13,
+   "metadata_modified": "2027-01-02T05:17:41.900259",
+   "prov_records": 14,
    "prov_log": "f79dbcdf-ec99-4f4c-9b84-b33175c35528.jsonld",
-   "changes": 16,
-   "last_change": "2027-01-01T19:44:26+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 17,
+   "last_change": "2027-01-02T05:53:42+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "8535916b-588f-4006-bb1a-5d9c587a92d7",
@@ -6754,12 +6805,12 @@
    "title": "Licenciamento Sanitário",
    "organization": "Secretaria de Saúde",
    "resources": 2,
-   "metadata_modified": "2027-01-01T05:12:40.145864",
-   "prov_records": 13,
+   "metadata_modified": "2027-01-02T05:17:46.036307",
+   "prov_records": 14,
    "prov_log": "8535916b-588f-4006-bb1a-5d9c587a92d7.jsonld",
-   "changes": 16,
-   "last_change": "2027-01-01T19:44:26+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 17,
+   "last_change": "2027-01-02T05:53:42+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
@@ -6767,12 +6818,12 @@
    "title": "Licenciamento Ambiental",
    "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
    "resources": 2,
-   "metadata_modified": "2027-01-01T05:12:29.898723",
-   "prov_records": 14,
+   "metadata_modified": "2027-01-02T05:17:35.594683",
+   "prov_records": 15,
    "prov_log": "75869ab7-ccce-40d6-aed6-4afca4c8cc82.jsonld",
-   "changes": 17,
-   "last_change": "2027-01-01T19:44:26+00:00",
-   "last_type": "NOT_FINGERPRINTED"
+   "changes": 18,
+   "last_change": "2027-01-02T05:53:42+00:00",
+   "last_type": "CONTENT_MOD"
   },
   {
    "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
